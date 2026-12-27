@@ -1,0 +1,9 @@
+# XXXX: Instance Cross Reference (ixf) (File format 1)
+# XXXX: Layout Primary cmos_dynamic_inverter_dipto
+# XXXX: End of header.
+% MP 4 MP 4
+% MN 4 MN 4
+% cmos_dynamic_inverter_dipto 5 cmos_dynamic_inverter_dipto 5
+0 M2 0 MPM0  
+0 M0 0 MNM1  
+0 M1 0 MNM0  

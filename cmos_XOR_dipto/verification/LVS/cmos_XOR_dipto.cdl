@@ -1,0 +1,54 @@
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  VLSI_B_FALL26_27_G6_dipto
+* Top Cell Name: cmos_XOR_dipto
+* View Name:     schematic
+* Netlisted on:  Oct 27 19:00:51 2026
+************************************************************************
+
+*.BIPOLAR
+*.RESI = 2000 
+*.RESVAL
+*.CAPVAL
+*.DIOPERI
+*.DIOAREA
+*.EQUATION
+*.SCALE METER
+*.MEGA
+.PARAM
+
+
+
+************************************************************************
+* Library Name: VLSI_B_FALL26_27_G6_dipto
+* Cell Name:    cmos_NOT_dipto
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT cmos_NOT_dipto GND INPUT OUTPUT VDD
+*.PININFO GND:B INPUT:B OUTPUT:B VDD:B
+MPM0 OUTPUT INPUT VDD VDD g45p1svt m=1 l=45n w=120n
+MNM0 OUTPUT INPUT GND GND g45n1svt m=1 l=45n w=120n
+.ENDS
+
+************************************************************************
+* Library Name: VLSI_B_FALL26_27_G6_dipto
+* Cell Name:    cmos_XOR_dipto
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT cmos_XOR_dipto A B GND OUT VDD
+*.PININFO A:I B:I GND:B OUT:B VDD:B
+MPM3 OUT B_ net4 VDD g45p1svt m=1 l=45n w=120n
+MPM2 net4 B VDD VDD g45p1svt m=1 l=45n w=120n
+MPM1 OUT A_ net4 VDD g45p1svt m=1 l=45n w=120n
+MPM0 net4 A VDD VDD g45p1svt m=1 l=45n w=120n
+MNM3 net25 B_ GND GND g45n1svt m=1 l=45n w=120n
+MNM2 OUT A_ net25 GND g45n1svt m=1 l=45n w=120n
+MNM1 net17 B GND GND g45n1svt m=1 l=45n w=120n
+MNM0 OUT A net17 GND g45n1svt m=1 l=45n w=120n
+XI2 GND A A_ VDD / cmos_NOT_dipto
+XI3 GND B B_ VDD / cmos_NOT_dipto
+.ENDS
+

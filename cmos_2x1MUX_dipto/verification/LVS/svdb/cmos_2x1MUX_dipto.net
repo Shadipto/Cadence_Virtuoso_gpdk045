@@ -1,0 +1,29 @@
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* CDL Netlist:                                              *
+*                                                           *
+* Cell Name  : cmos_2x1MUX_dipto                            *
+* Netlisted  : Sun Oct 25 12:49:51 2026                     *
+* Pegasus Version: 22.24-s003 Tue Jun 27 17:22:55 PDT 2023  *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+*.LDD
+*.DEVTMPLT 0 MN(g45n1svt) _nmos1v ndiff_conn(D) poly_conn(G) ndiff_conn(S) psubstrate(B)
+*.DEVTMPLT 1 MP(g45p1svt) _pmos1v pdiff_conn(D) poly_conn(G) pdiff_conn(S) nwell_conn(B)
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: cmos_2x1MUX_dipto                               *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt cmos_2x1MUX_dipto D0 D1 GND S VDD Y
+** N=11 EP=6 FDC=12
+M0 2 S GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=5.02367 scb=0.000976926 scc=1.20293e-06 $X=1380 $Y=6610 $dt=0
+M1 11 D0 GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=3.69959 scb=0.00013007 scc=4.39142e-09 $X=3420 $Y=1690 $dt=0
+M2 1 2 11 GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=7.13826 scb=0.00414171 scc=3.49155e-05 $X=3420 $Y=3790 $dt=0
+M3 1 D1 9 GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=7.04743 scb=0.00398471 scc=3.19263e-05 $X=4960 $Y=3770 $dt=0
+M4 9 S GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=3.69959 scb=0.00013007 scc=4.39142e-09 $X=4990 $Y=1650 $dt=0
+M5 Y 1 GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.4198 scb=0.000436058 scc=1.58149e-07 $X=6580 $Y=3590 $dt=0
+M6 VDD S 2 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=128.854 scb=0.0908352 scc=0.0186854 $X=1380 $Y=8380 $dt=1
+M7 10 D1 1 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=129.383 scb=0.0907987 scc=0.0187029 $X=3360 $Y=5980 $dt=1
+M8 VDD 2 10 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=129.383 scb=0.0907987 scc=0.0187029 $X=3360 $Y=7750 $dt=1
+M9 VDD D0 10 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=129.383 scb=0.0907987 scc=0.0187029 $X=4900 $Y=7750 $dt=1
+M10 10 S 1 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=130.989 scb=0.0906886 scc=0.018755 $X=4930 $Y=5970 $dt=1
+M11 VDD 1 Y VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=129.383 scb=0.0907987 scc=0.0187029 $X=6590 $Y=5580 $dt=1
+.ends cmos_2x1MUX_dipto

@@ -1,0 +1,38 @@
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  VLSI_B_FALL26_27_G6_dipto
+* Top Cell Name: cmos_trisate_inverter_dipto
+* View Name:     schematic
+* Netlisted on:  Oct 16 18:44:49 2026
+************************************************************************
+
+*.BIPOLAR
+*.RESI = 2000 
+*.RESVAL
+*.CAPVAL
+*.DIOPERI
+*.DIOAREA
+*.EQUATION
+*.SCALE METER
+*.MEGA
+.PARAM
+
+
+
+************************************************************************
+* Library Name: VLSI_B_FALL26_27_G6_dipto
+* Cell Name:    cmos_trisate_inverter_dipto
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT cmos_trisate_inverter_dipto EN GND IN OUT VDD
+*.PININFO EN:I IN:I GND:B OUT:B VDD:B
+MPM2 net6 EN VDD VDD g45p1svt m=1 l=45n w=120n
+MPM1 OUT net6 net4 VDD g45p1svt m=1 l=45n w=120n
+MPM0 net4 IN VDD VDD g45p1svt m=1 l=45n w=120n
+MNM2 net6 EN GND GND g45n1svt m=1 l=45n w=120n
+MNM1 net9 IN GND GND g45n1svt m=1 l=45n w=120n
+MNM0 OUT EN net9 GND g45n1svt m=1 l=45n w=120n
+.ENDS
+

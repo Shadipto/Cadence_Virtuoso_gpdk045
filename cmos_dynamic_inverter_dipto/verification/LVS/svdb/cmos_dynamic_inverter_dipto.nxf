@@ -1,0 +1,20 @@
+# XXXX: Net Cross Reference (nxf) (File format 1)
+# XXXX: Layout Primary cmos_dynamic_inverter_dipto
+# XXXX: End of header.
+% MP 4 MP 4 
+0 D 0 D
+0 G 0 G
+0 S 0 S
+0 B 0 B
+% MN 4 MN 4 
+0 D 0 D
+0 G 0 G
+0 S 0 S
+0 B 0 B
+% cmos_dynamic_inverter_dipto 5 cmos_dynamic_inverter_dipto 5 
+0 EN 0 EN
+0 GND 0 GND
+0 IN 0 IN
+0 OUT 0 OUT
+0 VDD 0 VDD
+0 6 0 net5

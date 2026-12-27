@@ -1,0 +1,23 @@
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* CDL Netlist:                                              *
+*                                                           *
+* Cell Name  : cmos_OR_dipto                                *
+* Netlisted  : Fri Oct 16 04:46:22 2026                     *
+* Pegasus Version: 22.24-s003 Tue Jun 27 17:22:55 PDT 2023  *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+*.LDD
+*.DEVTMPLT 0 MN(g45n1svt) _nmos1v ndiff_conn(D) poly_conn(G) ndiff_conn(S) psubstrate(B)
+*.DEVTMPLT 1 MP(g45p1svt) _pmos1v pdiff_conn(D) poly_conn(G) pdiff_conn(S) nwell_conn(B)
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: cmos_OR_dipto                                   *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt cmos_OR_dipto A B GND VDD Y
+** N=7 EP=5 FDC=6
+M0 1 A GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=3.69959 scb=0.00013007 scc=4.39142e-09 $X=840 $Y=1220 $dt=0
+M1 1 B GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=3.69959 scb=0.00013007 scc=4.39142e-09 $X=2440 $Y=1060 $dt=0
+M2 Y 1 GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=3.90754 scb=0.000173621 scc=9.53073e-09 $X=4930 $Y=2530 $dt=0
+M3 1 B 7 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=140.143 scb=0.0908602 scc=0.0166696 $X=1540 $Y=4030 $dt=1
+M4 7 A VDD VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=140.143 scb=0.0908602 scc=0.0166696 $X=1540 $Y=5990 $dt=1
+M5 Y 1 VDD VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=140.143 scb=0.0908602 scc=0.0166696 $X=4930 $Y=4680 $dt=1
+.ends cmos_OR_dipto

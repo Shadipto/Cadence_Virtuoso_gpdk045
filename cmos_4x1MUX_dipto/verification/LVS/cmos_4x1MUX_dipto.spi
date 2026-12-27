@@ -1,0 +1,53 @@
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* CDL Netlist:                                              *
+*                                                           *
+* Cell Name  : cmos_4x1MUX_dipto                            *
+* Netlisted  : Wed Oct 28 13:56:48 2026                     *
+* Pegasus Version: 22.24-s003 Tue Jun 27 17:22:55 PDT 2023  *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+*.LDD
+*.DEVTMPLT 0 MN(g45n1svt) _nmos1v ndiff_conn(D) poly_conn(G) ndiff_conn(S) psubstrate(B)
+*.DEVTMPLT 1 MP(g45p1svt) _pmos1v pdiff_conn(D) poly_conn(G) pdiff_conn(S) nwell_conn(B)
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: cmos_4x1MUX_dipto                               *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt cmos_4x1MUX_dipto D0 D1 D2 D3 GND S0 S1 VDD Y
+** N=26 EP=9 FDC=36
+M0 11 S0 GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=5.02367 scb=0.000976926 scc=1.20293e-06 $X=3720 $Y=10820 $dt=0
+M1 10 S0 GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=5.02367 scb=0.000976926 scc=1.20293e-06 $X=3740 $Y=23920 $dt=0
+M2 26 D2 GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=3.69959 scb=0.00013007 scc=4.39142e-09 $X=5760 $Y=5900 $dt=0
+M3 9 11 26 GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=7.13826 scb=0.00414171 scc=3.49155e-05 $X=5760 $Y=8000 $dt=0
+M4 25 D0 GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=3.69959 scb=0.00013007 scc=4.39142e-09 $X=5780 $Y=19000 $dt=0
+M5 8 10 25 GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=7.13826 scb=0.00414171 scc=3.49155e-05 $X=5780 $Y=21100 $dt=0
+M6 9 D3 22 GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=7.04743 scb=0.00398471 scc=3.19263e-05 $X=7300 $Y=7980 $dt=0
+M7 8 D1 21 GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=7.04743 scb=0.00398471 scc=3.19263e-05 $X=7320 $Y=21080 $dt=0
+M8 22 S0 GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=3.69959 scb=0.00013007 scc=4.39142e-09 $X=7330 $Y=5860 $dt=0
+M9 21 S0 GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=3.69959 scb=0.00013007 scc=4.39142e-09 $X=7350 $Y=18960 $dt=0
+M10 6 9 GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.4198 scb=0.000436058 scc=1.58149e-07 $X=8920 $Y=7800 $dt=0
+M11 7 8 GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.4198 scb=0.000436058 scc=1.58149e-07 $X=8940 $Y=20900 $dt=0
+M12 5 S1 GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=5.02367 scb=0.000976926 scc=1.20293e-06 $X=17970 $Y=16720 $dt=0
+M13 20 7 GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=3.69959 scb=0.00013007 scc=4.39142e-09 $X=20010 $Y=11800 $dt=0
+M14 3 5 20 GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=7.13826 scb=0.00414171 scc=3.49155e-05 $X=20010 $Y=13900 $dt=0
+M15 3 6 18 GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=7.04743 scb=0.00398471 scc=3.19263e-05 $X=21550 $Y=13880 $dt=0
+M16 18 S1 GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=3.69959 scb=0.00013007 scc=4.39142e-09 $X=21580 $Y=11760 $dt=0
+M17 Y 3 GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.4198 scb=0.000436058 scc=1.58149e-07 $X=23170 $Y=13700 $dt=0
+M18 VDD S0 11 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=128.854 scb=0.0908352 scc=0.0186854 $X=3720 $Y=12590 $dt=1
+M19 VDD S0 10 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=128.854 scb=0.0908352 scc=0.0186854 $X=3740 $Y=25690 $dt=1
+M20 24 D3 9 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=129.383 scb=0.0907987 scc=0.0187029 $X=5700 $Y=10190 $dt=1
+M21 VDD 11 24 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=129.383 scb=0.0907987 scc=0.0187029 $X=5700 $Y=11960 $dt=1
+M22 23 D1 8 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=129.383 scb=0.0907987 scc=0.0187029 $X=5720 $Y=23290 $dt=1
+M23 VDD 10 23 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=129.383 scb=0.0907987 scc=0.0187029 $X=5720 $Y=25060 $dt=1
+M24 VDD D2 24 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=129.383 scb=0.0907987 scc=0.0187029 $X=7240 $Y=11960 $dt=1
+M25 VDD D0 23 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=129.383 scb=0.0907987 scc=0.0187029 $X=7260 $Y=25060 $dt=1
+M26 24 S0 9 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=130.989 scb=0.0906886 scc=0.018755 $X=7270 $Y=10180 $dt=1
+M27 23 S0 8 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=130.989 scb=0.0906886 scc=0.018755 $X=7290 $Y=23280 $dt=1
+M28 VDD 9 6 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=129.383 scb=0.0907987 scc=0.0187029 $X=8930 $Y=9790 $dt=1
+M29 VDD 8 7 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=129.383 scb=0.0907987 scc=0.0187029 $X=8950 $Y=22890 $dt=1
+M30 VDD S1 5 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=128.854 scb=0.0908352 scc=0.0186854 $X=17970 $Y=18490 $dt=1
+M31 19 6 3 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=129.383 scb=0.0907987 scc=0.0187029 $X=19950 $Y=16090 $dt=1
+M32 VDD 5 19 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=129.383 scb=0.0907987 scc=0.0187029 $X=19950 $Y=17860 $dt=1
+M33 VDD 7 19 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=129.383 scb=0.0907987 scc=0.0187029 $X=21490 $Y=17860 $dt=1
+M34 19 S1 3 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=130.989 scb=0.0906886 scc=0.018755 $X=21520 $Y=16080 $dt=1
+M35 VDD 3 Y VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=129.383 scb=0.0907987 scc=0.0187029 $X=23180 $Y=15690 $dt=1
+.ends cmos_4x1MUX_dipto

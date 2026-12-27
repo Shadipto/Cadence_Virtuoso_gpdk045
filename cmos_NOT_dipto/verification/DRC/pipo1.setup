@@ -1,0 +1,17 @@
+case	"preserve"
+convertDot	"node"
+convertPin	"geometryAndText"
+hierDepth	32
+labelCase	"preserve"
+labelDepth	32
+library	"VLSI_B_FALL26_27_G6_dipto"
+logFile	"/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_NOT_dipto/verification/DRC/PIPO1.LOG"
+maxVertices	2048
+pinAttNum	0
+runDir	"/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_NOT_dipto/verification/DRC"
+strmFile	"/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_NOT_dipto/verification/DRC/cmos_NOT_dipto.gds.gz"
+strmVersion	5
+techLib	"gpdk045"
+topCell	"cmos_NOT_dipto"
+view	"layout"
+enableColoring

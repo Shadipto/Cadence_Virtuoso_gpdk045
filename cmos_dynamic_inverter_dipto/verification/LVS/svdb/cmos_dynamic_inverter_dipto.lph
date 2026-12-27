@@ -1,0 +1,8 @@
+# Placement Hierarchy File (lph)
+# 
+# 
+# 
+% cmos_dynamic_inverter_dipto 5
+M0 MN 4
+M1 MN 4
+M2 MP 4

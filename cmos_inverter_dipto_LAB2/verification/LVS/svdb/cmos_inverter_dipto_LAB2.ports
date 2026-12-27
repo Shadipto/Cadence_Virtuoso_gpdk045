@@ -1,0 +1,6 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary cmos_inverter_dipto_LAB2
+OUT 3 OUT 4990 5160 metal1_conn
+IN 1 IN 60 5110 metal1_conn
+VDD 4 VDD 2525 11620 metal1_conn
+GND 2 GND 2525 60 metal1_conn

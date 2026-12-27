@@ -1,0 +1,8 @@
+# Placement Hierarchy File (sph)
+# 
+# 
+# 
+% cmos_dynamic_inverter_dipto 5
+MPM0 MP 4
+MNM1 MN 4
+MNM0 MN 4

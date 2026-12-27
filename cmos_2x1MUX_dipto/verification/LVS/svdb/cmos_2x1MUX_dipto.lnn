@@ -1,0 +1,9 @@
+# SVDB: Layout Netlist Names (lnn)
+# SVDB: Layout Primary cmos_2x1MUX_dipto
+% cmos_2x1MUX_dipto 6
+3 S
+4 D1
+5 D0
+6 GND
+7 Y
+8 VDD

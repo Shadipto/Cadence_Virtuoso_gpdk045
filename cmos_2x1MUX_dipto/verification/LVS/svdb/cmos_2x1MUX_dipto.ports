@@ -1,0 +1,8 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary cmos_2x1MUX_dipto
+S 3 S 60 8480 metal1_conn
+GND 6 GND 3785 60 metal1_conn
+Y 7 Y 7510 4830 metal1_conn
+D1 4 D1 60 1700 metal1_conn
+D0 5 D0 60 5090 metal1_conn
+VDD 8 VDD 3785 10110 metal1_conn

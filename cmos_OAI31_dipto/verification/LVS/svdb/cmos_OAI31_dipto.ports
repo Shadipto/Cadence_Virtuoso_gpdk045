@@ -1,0 +1,9 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary cmos_OAI31_dipto
+C 3 C 60 3720 metal1_conn
+OUTPUT 6 OUTPUT 8030 4960 metal1_conn
+A 4 A 60 8680 metal1_conn
+D 1 D 60 1240 metal1_conn
+VDD 7 VDD 4045 12400 metal1_conn
+B 2 B 60 6200 metal1_conn
+GND 5 GND 4045 60 metal1_conn

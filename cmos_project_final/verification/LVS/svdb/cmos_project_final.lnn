@@ -1,0 +1,10 @@
+# SVDB: Layout Netlist Names (lnn)
+# SVDB: Layout Primary cmos_project_final
+% cmos_project_final 7
+1 D
+2 B
+3 A
+4 C
+5 GND
+6 F
+7 VDD

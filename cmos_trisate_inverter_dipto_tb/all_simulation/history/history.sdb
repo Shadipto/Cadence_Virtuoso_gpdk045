@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<setupdb version="7">history
+	<active>Active Setup</active>
+	<history>History
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.0
+			<timestamp>Oct 16 15:56:07 2026</timestamp>
+			<uuid>{0a8c1197-be08-451d-b9f5-558d919cd128}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_trisate_inverter_dipto_tb/all_simulation/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_trisate_inverter_dipto_tb/all_simulation/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/home/user_24/simulation/results/maestro/ExplorerRun.0</psfdir>
+			<simdir>/home/user_24/simulation/results/maestro/ExplorerRun.0</simdir>
+		</historyentry>
+	</history>
+</setupdb>

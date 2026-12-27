@@ -1,0 +1,9 @@
+CADENCE IHNL11140
+$model
+VLSI_B_FALL26_27_G6_dipto/cmos_XOR_dipto/schematic cmos_XOR_dipto
+VLSI_B_FALL26_27_G6_dipto/cmos_NOT_dipto/schematic cmos_NOT_dipto
+$endmodel
+$net
+$endnet
+$param
+$endparam

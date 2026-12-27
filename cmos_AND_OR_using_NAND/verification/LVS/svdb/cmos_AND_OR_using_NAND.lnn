@@ -1,0 +1,9 @@
+# SVDB: Layout Netlist Names (lnn)
+# SVDB: Layout Primary cmos_AND_OR_using_NAND
+% cmos_AND_OR_using_NAND 6
+2 C
+3 B
+4 A
+5 GND
+6 Y
+7 VDD

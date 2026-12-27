@@ -1,0 +1,7 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary cmos_trisate_inverter_dipto
+IN 3 IN 60 6400 metal1_conn
+VDD 6 VDD 2440 8490 metal1_conn
+EN 1 EN 60 2140 metal1_conn
+GND 4 GND 2440 60 metal1_conn
+OUT 5 OUT 4820 4280 metal1_conn

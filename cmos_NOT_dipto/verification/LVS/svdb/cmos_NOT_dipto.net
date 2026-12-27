@@ -1,0 +1,19 @@
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* CDL Netlist:                                              *
+*                                                           *
+* Cell Name  : cmos_NOT_dipto                               *
+* Netlisted  : Sat Oct 17 04:01:57 2026                     *
+* Pegasus Version: 22.24-s003 Tue Jun 27 17:22:55 PDT 2023  *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+*.LDD
+*.DEVTMPLT 0 MN(g45n1svt) _nmos1v ndiff_conn(D) poly_conn(G) ndiff_conn(S) psubstrate(B)
+*.DEVTMPLT 1 MP(g45p1svt) _pmos1v pdiff_conn(D) poly_conn(G) pdiff_conn(S) nwell_conn(B)
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: cmos_NOT_dipto                                  *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt cmos_NOT_dipto GND INPUT OUTPUT VDD
+** N=4 EP=4 FDC=2
+M0 OUTPUT INPUT GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=12.9282 scb=0.0134361 scc=0.000622896 $X=1070 $Y=1020 $dt=0
+M1 OUTPUT INPUT VDD VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=140.143 scb=0.0908602 scc=0.0166696 $X=1070 $Y=1900 $dt=1
+.ends cmos_NOT_dipto

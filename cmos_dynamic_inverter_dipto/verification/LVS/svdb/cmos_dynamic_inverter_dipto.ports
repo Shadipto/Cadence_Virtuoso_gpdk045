@@ -1,0 +1,7 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary cmos_dynamic_inverter_dipto
+GND 3 GND 1660 60 metal1_conn
+IN 1 IN 60 1630 metal1_conn
+OUT 4 OUT 3260 3260 metal1_conn
+EN 2 EN 60 4890 metal1_conn
+VDD 5 VDD 1660 6460 metal1_conn

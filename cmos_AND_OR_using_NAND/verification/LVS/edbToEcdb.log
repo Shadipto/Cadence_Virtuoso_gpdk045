@@ -1,0 +1,17 @@
+
+/home/cadence/lnx/pegasus_22/tools.lnx86/Pegasus/bin/64bit/edbToEcdb Output Summary
+========================================================================
+
+Delete EDB      : N
+EDB Library dir : cmos_AND_OR_using_NAND_27256.db
+ECDB dir        : ./
+Top Cell        : cmos_AND_OR_using_NAND
+CDL netlist     : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_AND_OR_using_NAND/verification/LVS/svdb/cmos_AND_OR_using_NAND.net
+Layer map file  : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_AND_OR_using_NAND/verification/LVS/svdb/cmos_AND_OR_using_NAND.ecdbmap
+Text map file   : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_AND_OR_using_NAND/verification/LVS/svdb/cmos_AND_OR_using_NAND.ports
+Dependency map  : cmos_AND_OR_using_NAND.lmap.perc
+Lvs file        : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_AND_OR_using_NAND/verification/LVS/svdb/cmos_AND_OR_using_NAND.lvsfile
+Float net file  : .cmos_AND_OR_using_NAND.info.softchk
+threads         : 32
+debug           : 0
+Source Library  : cmos_AND_OR_using_NAND_27256

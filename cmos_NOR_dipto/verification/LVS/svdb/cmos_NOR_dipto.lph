@@ -1,0 +1,9 @@
+# Placement Hierarchy File (lph)
+# 
+# 
+# 
+% cmos_NOR_dipto 5
+M0 MN 4
+M1 MN 4
+M2 MP 4
+M3 MP 4

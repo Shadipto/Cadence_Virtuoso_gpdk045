@@ -1,0 +1,25 @@
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* CDL Netlist:                                              *
+*                                                           *
+* Cell Name  : cmos_OAI31_dipto                             *
+* Netlisted  : Tue Oct 27 18:01:54 2026                     *
+* Pegasus Version: 22.24-s003 Tue Jun 27 17:22:55 PDT 2023  *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+*.LDD
+*.DEVTMPLT 0 MN(g45n1svt) _nmos1v ndiff_conn(D) poly_conn(G) ndiff_conn(S) psubstrate(B)
+*.DEVTMPLT 1 MP(g45p1svt) _pmos1v pdiff_conn(D) poly_conn(G) pdiff_conn(S) nwell_conn(B)
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: cmos_OAI31_dipto                                *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt cmos_OAI31_dipto A B C D GND OUTPUT VDD
+** N=10 EP=7 FDC=8
+M0 OUTPUT A 8 GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=4.41834 scb=0.000408524 scc=1.36371e-07 $X=1920 $Y=3740 $dt=0
+M1 8 D GND GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=3.69959 scb=0.00013007 scc=4.39142e-09 $X=4160 $Y=1160 $dt=0
+M2 OUTPUT B 8 GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=3.69959 scb=0.00013007 scc=4.39142e-09 $X=4160 $Y=3740 $dt=0
+M3 OUTPUT C 8 GND g45n1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=3.69959 scb=0.00013007 scc=4.39142e-09 $X=6200 $Y=3740 $dt=0
+M4 OUTPUT C 9 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=140.143 scb=0.0908602 scc=0.0166696 $X=2180 $Y=5560 $dt=1
+M5 9 B 10 VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=140.143 scb=0.0908602 scc=0.0166696 $X=2180 $Y=7720 $dt=1
+M6 10 A VDD VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=140.143 scb=0.0908602 scc=0.0166696 $X=2180 $Y=9960 $dt=1
+M7 OUTPUT D VDD VDD g45p1svt L=4.5e-08 W=1.2e-07 AD=1.68e-14 AS=1.68e-14 PD=5.2e-07 PS=5.2e-07 fw=1.2e-07 sa=1.4e-07 sb=1.4e-07 sca=140.143 scb=0.0908602 scc=0.0166696 $X=4810 $Y=7770 $dt=1
+.ends cmos_OAI31_dipto

@@ -1,0 +1,70 @@
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: strmout version IC23.1-64b 08/08/2023 22:57 (cpgbld15) $
+          : sub-version  IC23.1-64b.ISR1.30 
+Started at: 16-Oct-2026  04:45:18
+User Name : user_24
+Host Name : cadence
+Directory : /home/user_24/Fall2627_G6
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+WARNING (XSTRM-20): Output Stream file '/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OR_dipto/verification/DRC/cmos_OR_dipto.gds.gz' already exists. It will be overwritten.
+INFO (XSTRM-217): Reading the layer map file, /home/cadence/tech/gpdk045_v_6_0/gpdk045/gpdk045.layermap
+WARNING (XSTRM-333): The '-enableColoring' option will be ignored during XStream Out. This is because there is no color entry in the layer map and the object map file.
+INFO (XSTRM-427): Based on current hardware configuration, running XStream Out translation in multi-threaded mode with 4 threads.
+INFO (XSTRM-280): The output file will be a compressed file because the file name has extension .gz
+INFO (XSTRM-162): You have not used the '-viaMap' option. If the OpenAccess design has native oaVia instances, use the '-viaMap' option for preserving oaVia instances in a XStream Out - XStream In round trip. Using the '-viaMap' option improves performance and VM usage of applications using the Streamed-In design.
+
+Summary of Options :
+library                                 VLSI_B_FALL26_27_G6_dipto
+strmFile                                /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OR_dipto/verification/DRC/cmos_OR_dipto.gds.gz
+topCell                                 cmos_OR_dipto
+view                                    layout
+runDir                                  /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OR_dipto/verification/DRC
+logFile                                 /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OR_dipto/verification/DRC/PIPO1.LOG
+techLib                                 gpdk045
+hierDepth                               32
+maxVertices                             2048
+layerMap                                /home/cadence/tech/gpdk045_v_6_0/gpdk045/gpdk045.layermap
+userSkillFile                           /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OR_dipto/verification/DRC/strmout.il
+labelDepth                              32
+case                                    Preserve
+convertDot                              node
+convertPin                              geometryAndText
+
+INFO (XSTRM-180): You have not used the '-objectMap' option. The design has instance(s) of at least one of following OpenAccess objects: oaBlockage, oaBoundary, oaRow, and oaMarker. Any information about these objects will not be translated into the generated stream file. Use the '-objectMap' option to translate/preserve these objects using XStream.
+INFO (XSTRM-223): 1. Translating stdVia gpdk045/M1_PO/layout as STRUCTURE M1_PO_CDNS_792104318730.
+INFO (XSTRM-223): 2. Translating cellview gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_792104318730.
+INFO (XSTRM-223): 3. Translating cellview gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_792104318731.
+INFO (XSTRM-223): 4. Translating cellview VLSI_B_FALL26_27_G6_dipto/cmos_OR_dipto/layout as STRUCTURE cmos_OR_dipto.
+
+Summary of Objects Translated:
+	Scalar Instances:                       6
+	Array Instances:                        0
+	Polygons:                               0
+	Paths:                                  0
+	Rectangles:                             48
+	Lines:                                  0
+	Arcs:                                   0
+	Donuts:                                 0
+	Dots:                                   0
+	Ellipses:                               0
+	Boundaries:                             0
+	Area Blockages:                         0
+	Layer Blockages:                        0
+	Area Halos:                             0
+	Markers:                                0
+	Rows:                                   0
+	Stitch:                                 0
+	Standard Vias                           3
+	Custom Vias:                            0
+	CdsGen Vias:                            0
+	Pathsegs:                               42
+	Text:                                   0
+	TextDisplay:                            0
+	Cells:                                  4
+
+Elapsed Time: 0.6s   User Time: 0.4s   CPU Time: 0.1s   Peak VM: 165536KB
+INFO (XSTRM-234): Translation completed. '0' error(s) and '2' warning(s) found.

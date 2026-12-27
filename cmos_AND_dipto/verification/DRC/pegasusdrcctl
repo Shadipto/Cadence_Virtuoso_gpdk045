@@ -1,0 +1,12 @@
+text_depth -primary;
+virtual_connect -colon no;
+virtual_connect -semicolon_as_colon yes;
+virtual_connect -name "?";
+virtual_connect -report no;
+virtual_connect -depth -primary;
+report_summary -drc "cmos_AND_dipto.sum" -replace;
+max_results -drc 1000;
+results_db -drc "/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_AND_dipto/verification/DRC/cmos_AND_dipto.drc_errors.gdsii" -gdsii;
+abort_on_layout_error yes;
+layout_format gdsii;
+layout_path "/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_AND_dipto/verification/DRC/cmos_AND_dipto.gds.gz";

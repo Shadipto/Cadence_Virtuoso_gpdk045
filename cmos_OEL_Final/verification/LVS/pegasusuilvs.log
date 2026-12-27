@@ -1,0 +1,710 @@
+Running: /home/cadence/lnx/pegasus_22/tools.lnx86/Pegasus/bin/64bit/pegasusvirt \
+  -isPegasus \
+  -mode lvs \
+  -global_log_file /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/pegasusuilvs.log \
+  -control /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/pegasuslvsctl \
+  -df2_version IC23.1.0 \
+  -run_dir /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS \
+  -no_rules_check \
+  -flatten \
+  -qrc_data \
+  -schLibName VLSI_B_FALL26_27_G6_dipto \
+  -schCellName cmos_OEL_Final \
+  -schViewName schematic \
+  -simViewList auCdl\ schematic \
+  -simStopList auCdl \
+  -displayPinInfo \
+  -source_cdl /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/cmos_OEL_Final.cdl \
+  -spice /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/cmos_OEL_Final.spi \
+  -layLibName VLSI_B_FALL26_27_G6_dipto \
+  -layCellName cmos_OEL_Final \
+  -layViewName layout \
+  -igds /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/cmos_OEL_Final.gds.gz \
+  -layScale 0.0005 \
+  -layTechLib gpdk045 \
+  -convertPin geometryAndText \
+  -replaceBusBitChar nil \
+  -noConvertHalfWidthPath nil \
+  -layHierDepth 32 \
+  -layMaxVertices 2048 \
+  -enableColoring yes \
+  -rulesFile /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/.technology.rul \
+  -log_dir LOGS
+
+
+
+Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.04s.
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: strmout version IC23.1-64b 08/08/2023 22:57 (cpgbld15) $
+          : sub-version  IC23.1-64b.ISR1.30 
+Started at: 26-Dec-2026  14:44:05
+User Name : user_24
+Host Name : cadence
+Directory : /home/user_24/Fall2627_G6
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+WARNING (XSTRM-20): Output Stream file '/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/cmos_OEL_Final.gds.gz' already exists. It will be overwritten.
+Loading gpdk045/libInit.il ...
+	Loading gpdk045/loadCxt.ile ... done!
+	Loading context 'gpdk045' from library 'gpdk045' ... done!
+	Loading context 'pdkUtils' from library 'gpdk045' ... done!
+	Loading gpdk045/gpdk045_customFilter.il ... done!
+	Loading gpdk045/libInitCustomExit.il ... 
+	Loading Environment Settings ...
+	Loading gpdk045/gpdk045_PDKRegistrations.il ... done!
+
+  *************************************************************           
+  *              Cadence Design Systems, Inc.                 *           
+  *                                                           *           
+  *                    Generic 45nm PDK                       *           
+  *                        (gpdk045)                          *           
+  *                                                           *           
+  *************************************************************           
+	
+
+	VERSION: 6.0 (09-September-2019)
+
+done!
+Loaded gpdk045/libInit.il successfully!
+INFO (XSTRM-217): Reading the layer map file, /home/cadence/tech/gpdk045_v_6_0/gpdk045/gpdk045.layermap
+WARNING (XSTRM-333): The '-enableColoring' option will be ignored during XStream Out. This is because there is no color entry in the layer map and the object map file.
+INFO (XSTRM-427): Based on current hardware configuration, running XStream Out translation in multi-threaded mode with 4 threads.
+INFO (XSTRM-280): The output file will be a compressed file because the file name has extension .gz
+INFO (XSTRM-162): You have not used the '-viaMap' option. If the OpenAccess design has native oaVia instances, use the '-viaMap' option for preserving oaVia instances in a XStream Out - XStream In round trip. Using the '-viaMap' option improves performance and VM usage of applications using the Streamed-In design.
+
+Summary of Options :
+library                                 VLSI_B_FALL26_27_G6_dipto
+strmFile                                /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/cmos_OEL_Final.gds.gz
+topCell                                 cmos_OEL_Final
+view                                    layout
+runDir                                  /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS
+logFile                                 /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/PIPO1.LOG
+techLib                                 gpdk045
+hierDepth                               32
+maxVertices                             2048
+layerMap                                /home/cadence/tech/gpdk045_v_6_0/gpdk045/gpdk045.layermap
+userSkillFile                           /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/strmout.il
+labelDepth                              32
+case                                    Preserve
+convertDot                              node
+convertPin                              geometryAndText
+
+INFO (XSTRM-180): You have not used the '-objectMap' option. The design has instance(s) of at least one of following OpenAccess objects: oaBlockage, oaBoundary, oaRow, and oaMarker. Any information about these objects will not be translated into the generated stream file. Use the '-objectMap' option to translate/preserve these objects using XStream.
+INFO (XSTRM-223): 1. Translating stdVia gpdk045/M1_PO/layout as STRUCTURE M1_PO_CDNS_798274645010.
+INFO (XSTRM-223): 2. Translating stdVia gpdk045/M1_NWELL/layout as STRUCTURE M1_NWELL_CDNS_798274645011.
+INFO (XSTRM-223): 3. Translating stdVia gpdk045/M1_PSUB/layout as STRUCTURE M1_PSUB_CDNS_798274645012.
+INFO (XSTRM-223): 4. Translating stdVia gpdk045/M1_NWELL/layout as STRUCTURE M1_NWELL_CDNS_798274645013.
+INFO (XSTRM-223): 5. Translating cellview gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_798274645010.
+INFO (XSTRM-223): 6. Translating cellview gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_798274645011.
+INFO (XSTRM-223): 7. Translating cellview gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_798274645012.
+INFO (XSTRM-223): 8. Translating cellview gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_798274645013.
+INFO (XSTRM-223): 9. Translating cellview gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_798274645014.
+INFO (XSTRM-223): 10. Translating cellview gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_798274645015.
+INFO (XSTRM-223): 11. Translating cellview gpdk045/pmos1v/layout as STRUCTURE pmos1v_CDNS_798274645016.
+INFO (XSTRM-223): 12. Translating cellview gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_798274645017.
+INFO (XSTRM-223): 13. Translating cellview gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_798274645018.
+INFO (XSTRM-223): 14. Translating cellview gpdk045/nmos1v/layout as STRUCTURE nmos1v_CDNS_798274645019.
+INFO (XSTRM-223): 15. Translating cellview VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/layout as STRUCTURE cmos_OEL_Final.
+
+Summary of Objects Translated:
+	Scalar Instances:                       10
+	Array Instances:                        0
+	Polygons:                               0
+	Paths:                                  0
+	Rectangles:                             193
+	Lines:                                  0
+	Arcs:                                   0
+	Donuts:                                 0
+	Dots:                                   0
+	Ellipses:                               0
+	Boundaries:                             0
+	Area Blockages:                         0
+	Layer Blockages:                        0
+	Area Halos:                             0
+	Markers:                                0
+	Rows:                                   0
+	Stitch:                                 0
+	Standard Vias                           8
+	Custom Vias:                            0
+	CdsGen Vias:                            0
+	Pathsegs:                               38
+	Text:                                   0
+	TextDisplay:                            0
+	Cells:                                  15
+
+Elapsed Time: 0.7s   User Time: 0.4s   CPU Time: 0.1s   Peak VM: 166160KB
+INFO (XSTRM-234): Translation completed. '0' error(s) and '2' warning(s) found.
+
+Creation of CDL for VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/schematic is started
+ si -batch /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/ >/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/SI.OUT 2>/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/SI.LOG 
+Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.05s.
+
+Running simulation in directory: "/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/".
+
+Loading gpdk045/libInit.il ...
+	Loading gpdk045/loadCxt.ile ... done!
+	Loading context 'gpdk045' from library 'gpdk045' ... done!
+	Loading context 'pdkUtils' from library 'gpdk045' ... done!
+	Loading gpdk045/gpdk045_customFilter.il ... done!
+	Loading gpdk045/libInitCustomExit.il ... 
+	Loading Environment Settings ...
+	Loading gpdk045/gpdk045_PDKRegistrations.il ... done!
+
+  *************************************************************           
+  *              Cadence Design Systems, Inc.                 *           
+  *                                                           *           
+  *                    Generic 45nm PDK                       *           
+  *                        (gpdk045)                          *           
+  *                                                           *           
+  *************************************************************           
+	
+
+	VERSION: 6.0 (09-September-2019)
+
+done!
+Loaded gpdk045/libInit.il successfully!
+Loading hnlInit.cxt 
+Running Artist Hierarchical Netlisting ...
+End netlisting Dec 26 14:44:06 2026
+
+Running simin
+
+Running runSim()...
+
+
+Running runsim with simulator: "auCdl"
+Begin simulation:    Dec 26 14:44:06 2026
+
+auCdl netlisting completed
+End simulation:      Dec 26 14:44:06 2026
+INFO (AUCDL-21): (Analog) CDL netlisting completed successfully.
+
+Pegasus 22.24-s003 tmSRG02AvU+v8N52fET4aQ 2026-12-26 14:44:10 35301 cadence
+Copyright 2023 Cadence Design Systems, Inc.
+All rights reserved worldwide.
+
+INFO:    Command Line Options: -lvs -top_cell cmos_OEL_Final -log_dir LOGS -flatten -source_top_cell cmos_OEL_Final -spice /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/cmos_OEL_Final.spi -qrc_data -control /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/pegasuslvsctl -ui_data -gdb_data /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/.technology.rul
+INFO:    Launch host CPU: Model: Intel(R) Xeon(R) CPU E5-2440 v2 @ 1.90GHz, OS: Red Hat Enterprise Linux Server release 7.9 (Maipo), Logical cores: 32, Physical cores: 16, Cache: 20480 KB, CPU Speed: 1200.02 MHz
+         Launch host Memory: MemTotal: 193212 MB,  MemFree: 169165 MB,  SwapTotal: 95367 MB,  SwapFree: 95367 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 714 MB
+INFO:    Current path: /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS
+INFO:    Run directory same as current path
+INFO:    Log directory: /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/LOGS
+INFO:    PVL parsing results:
+WARNING: In technology 'gpdk045_pvs', the rule set 'default' is not a Pegasus rule set.
+It will be accepted for this run but should be changed to a pegasusRuleSet.
+WARNING: TEXT_DEPTH at line 87 in file /home/cadence/tech/gpdk045_v_6_0/pvs/./pvlLVS.rul is skipped. It is set in control file.
+WARNING: MASK_SVDB_DIR at line 88 in file /home/cadence/tech/gpdk045_v_6_0/pvs/./pvlLVS.rul is skipped. It is set in control file.
+
+INFO:    See "/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/LOGS/pvl.log" for additional details.
+
+INFO:    Checking out 1 license(s) of feature: 'Pegasus_LVS' version 22.2
+INFO:    License checkout successful ... 2026-12-26 14:44:15
+
+INFO:    Checking out 1 license(s) of feature: 'Pegasus_16nm' version 22.2
+INFO:    License checkout successful ... 2026-12-26 14:44:15
+INFO:    Worker 0 started on host cadence with 1 cpu(s)
+         CPU: Model: Intel(R) Xeon(R) CPU E5-2440 v2 @ 1.90GHz, OS: Red Hat Enterprise Linux Server release 7.9 (Maipo), Logical cores: 32, Physical cores: 16, Cache: 20480 KB, CPU Speed: 2200.12 MHz
+         Memory: MemTotal: 193212 MB,  MemFree: 169128 MB,  SwapTotal: 95367 MB,  SwapFree: 95367 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 714 MB
+INFO:    LVS report file: /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/cmos_OEL_Final.rep 
+INFO:    Extracted layout netlist: /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/cmos_OEL_Final.spi 
+INFO:    Setting LAYOUT_PATH to: /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/cmos_OEL_Final.gds.gz 
+INFO:    Setting LAYOUT_PRIMARY to: cmos_OEL_Final 
+INFO:    Setting SCHEMATIC_PATH to: /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/cmos_OEL_Final.cdl 
+INFO:    Setting SCHEMATIC_PRIMARY to: cmos_OEL_Final 
+
+INFO:    Gdsii input summary
+         File name: /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/cmos_OEL_Final.gds.gz
+         File size: 2666
+         Version: 5.0
+         Library name: VLSI_B_FALL26_27_G6_dipto
+         Last modified: 2026-12-22 14:19:6
+         Last accessed: 2026-12-26 14:44:5
+         Database unit in user units: 0.0005
+         Database unit in meters: 5e-10
+         Magnification: 1 
+
+INFO:    Cell Summary:
+         ----------------------------------------------------------------------------
+             CELL                          INSTANCE    GEOMETRY      LABELS        HREF        FREF
+         ----------------------------------------------------------------------------
+         M1_PO_CDNS_798274645010                  0           3           0           5           5
+         M1_NWELL_CDNS_798274645011               0           5           0           1           1
+         M1_PSUB_CDNS_798274645012                0           4           0           1           1
+         M1_NWELL_CDNS_798274645013               0           5           0           1           1
+         pmos1v_CDNS_798274645010                 0          11           3           1           1
+         pmos1v_CDNS_798274645011                 0          18           4           1           1
+         nmos1v_CDNS_798274645012                 0          13           1           1           1
+         nmos1v_CDNS_798274645013                 0          14           2           1           1
+         pmos1v_CDNS_798274645014                 0          17           5           1           1
+         pmos1v_CDNS_798274645015                 0          18           4           1           1
+         pmos1v_CDNS_798274645016                 0          25           5           1           1
+         nmos1v_CDNS_798274645017                 0          12           1           1           1
+         nmos1v_CDNS_798274645018                 0          16           2           1           1
+         nmos1v_CDNS_798274645019                 0          13           1           1           1
+         cmos_OEL_Final                          18          51           7           1           1
+         ----------------------------------------------------------------------------
+         TOTAL CELL = 15;  INSTANCE = 18;  GEOMETRY = 225;  LABEL = 35
+
+INFO:    Layer Summary:
+         ----------------------------------------------------------------------------
+             LAYER                       ID       HPN      HTC        FPN       FTC
+         ----------------------------------------------------------------------------
+         BJTdum                        1000         0         0         0         0
+         Bondpad                       1001         0         0         0         0
+         Cap3dum                       1002         0         0         0         0
+         CapMetal                      1003         0         0         0         0
+         Capdum                        1004         0         0         0         0
+         Cont                          1005        43         0        47         0
+         DIOdummy                      1006         0         0         0         0
+         IND2dummy                     1007         0         0         0         0
+         INDdummy                      1008         0         0         0         0
+         M1Resdum                      1009         0         0         0         0
+         M2Resdum                      1010         0         0         0         0
+         M3Resdum                      1011         0         0         0         0
+         M4Resdum                      1012         0         0         0         0
+         M5Resdum                      1013         0         0         0         0
+         M6Resdum                      1014         0         0         0         0
+         M7Resdum                      1015         0         0         0         0
+         M8Resdum                      1016         0         0         0         0
+         M9Resdum                      1017         0         0         0         0
+         M10Resdum                     1018         0         0         0         0
+         M11Resdum                     1019         0         0         0         0
+         Metal1                        1020        51         0        55         0
+         Metal2                        1021         0         0         0         0
+         Metal3                        1022         0         0         0         0
+         Metal4                        1023         0         0         0         0
+         Metal5                        1024         0         0         0         0
+         Metal6                        1025         0         0         0         0
+         Metal7                        1026         0         0         0         0
+         Metal8                        1027         0         0         0         0
+         Metal9                        1028         0         0         0         0
+         Metal10                       1029         0         0         0         0
+         Metal11                       1030         0         0         0         0
+         NPN2dum                       1031         0         0         0         0
+         NPN5dum                       1032         0         0         0         0
+         NPN10dum                      1033         0         0         0         0
+         NPNdummy                      1034         0         0         0         0
+         Nburied                       1035         0         0         0         0
+         Nhvt                          1036         0         0         0         0
+         Nimp                          1037        13         0        13         0
+         Nlvt                          1038         0         0         0         0
+         Nwell                         1039         8         0         8         0
+         Nzvt                          1040         0         0         0         0
+         Oxide                         1041        35         0        35         0
+         Oxide_thk                     1042         0         0         0         0
+         PNPdummy                      1043         0         0         0         0
+         Phvt                          1044         0         0         0         0
+         Pimp                          1045        13         0        13         0
+         Plvt                          1046         0         0         0         0
+         Poly                          1047        62         0        66         0
+         Psub                          1048         0         0         0         0
+         ResWdum                       1049         0         0         0         0
+         Resdum                        1050         0         0         0         0
+         SiProt                        1051         0         0         0         0
+         Via1                          1052         0         0         0         0
+         Via2                          1053         0         0         0         0
+         Via3                          1054         0         0         0         0
+         Via4                          1055         0         0         0         0
+         Via5                          1056         0         0         0         0
+         Via6                          1057         0         0         0         0
+         Via7                          1058         0         0         0         0
+         Via8                          1059         0         0         0         0
+         Via9                          1060         0         0         0         0
+         Via10                         1061         0         0         0         0
+         ind10_text                    1062         0         0         0         0
+         ind11_text                    1063         0         0         0         0
+         metal1_conn_text              1064         0        20         0        20
+         metal2_conn_text              1065         0         0         0         0
+         metal3_conn_text              1066         0         0         0         0
+         metal4_conn_text              1067         0         0         0         0
+         metal5_conn_text              1068         0         0         0         0
+         metal6_conn_text              1069         0         0         0         0
+         metal7_conn_text              1070         0         0         0         0
+         metal8_conn_text              1071         0         0         0         0
+         metal9_conn_text              1072         0         0         0         0
+         metal10_conn_text             1073         0         0         0         0
+         metal11_conn_text             1074         0         0         0         0
+         m1_label                      1076         0         0         0         0
+         m2_label                      1077         0         0         0         0
+         m3_label                      1078         0         0         0         0
+         m4_label                      1079         0         0         0         0
+         m5_label                      1080         0         0         0         0
+         m6_label                      1081         0         0         0         0
+         m7_label                      1082         0         0         0         0
+         m8_label                      1083         0         0         0         0
+         m9_label                      1084         0         0         0         0
+         m10_label                     1085         0         0         0         0
+         m11_label                     1086         0         0         0         0
+         m1_pin                        1087         0         0         0         0
+         m2_pin                        1088         0         0         0         0
+         m3_pin                        1089         0         0         0         0
+         m4_pin                        1090         0         0         0         0
+         m5_pin                        1091         0         0         0         0
+         m6_pin                        1092         0         0         0         0
+         m7_pin                        1093         0         0         0         0
+         m8_pin                        1094         0         0         0         0
+         m9_pin                        1095         0         0         0         0
+         m10_pin                       1096         0         0         0         0
+         m11_pin                       1097         0         0         0         0
+         text                          1098         0         0         0         0
+         nwell_conn_text              10645         0         5         0         5
+         nwell_label                  10765         0         5         0         5
+         nwell_pin                    10875         0         5         0         5
+         ----------------------------------------------------------------------------
+
+INFO:    CHIP EXTENT: 0 0 6550 6550
+
+
+INFO:    Ports ...
+         ========================================================================
+
+INFO:    Texts For Connectivity ...
+         ========================================================================
+         Y (3.245, 1.640) 1064 cmos_OEL_Final
+         VDD (1.637, 3.245) 1064 cmos_OEL_Final
+         GND (1.637, 0.030) 1064 cmos_OEL_Final
+         D (1.808, 1.100) 1064 cmos_OEL_Final
+         C (1.695, 1.385) 1064 cmos_OEL_Final
+         B (0.240, 1.655) 1064 cmos_OEL_Final
+         A (1.475, 1.255) 1064 cmos_OEL_Final
+         S_source_0 (-0.080, 0.120) 1064 nmos1v_CDNS_798274645019
+         S_source_0 (-0.080, 0.120) 1064 nmos1v_CDNS_798274645018
+         D_drain_1 (0.125, 0.120) 1064 nmos1v_CDNS_798274645018
+         D_drain_1 (0.125, 0.060) 1064 nmos1v_CDNS_798274645017
+         B (0.022, 0.360) 10765 pmos1v_CDNS_798274645016
+         S_source_0 (-0.080, 0.360) 1064 pmos1v_CDNS_798274645016
+         D_drain_1 (0.125, 0.360) 1064 pmos1v_CDNS_798274645016
+         B (0.022, 0.360) 10875 pmos1v_CDNS_798274645016
+         B (0.022, 0.360) 10645 pmos1v_CDNS_798274645016
+         B (0.077, 0.360) 10765 pmos1v_CDNS_798274645015
+         D_drain_1 (0.125, 0.360) 1064 pmos1v_CDNS_798274645015
+         B (0.077, 0.360) 10875 pmos1v_CDNS_798274645015
+         B (0.077, 0.360) 10645 pmos1v_CDNS_798274645015
+         B (0.022, 0.120) 10765 pmos1v_CDNS_798274645014
+         S_source_0 (-0.080, 0.120) 1064 pmos1v_CDNS_798274645014
+         D_drain_1 (0.125, 0.120) 1064 pmos1v_CDNS_798274645014
+         B (0.022, 0.120) 10875 pmos1v_CDNS_798274645014
+         B (0.022, 0.120) 10645 pmos1v_CDNS_798274645014
+         S_source_0 (-0.080, 0.060) 1064 nmos1v_CDNS_798274645013
+         D_drain_1 (0.125, 0.060) 1064 nmos1v_CDNS_798274645013
+         S_source_0 (-0.080, 0.120) 1064 nmos1v_CDNS_798274645012
+         B (-0.033, 0.360) 10765 pmos1v_CDNS_798274645011
+         S_source_0 (-0.080, 0.360) 1064 pmos1v_CDNS_798274645011
+         B (-0.033, 0.360) 10875 pmos1v_CDNS_798274645011
+         B (-0.033, 0.360) 10645 pmos1v_CDNS_798274645011
+         B (0.022, 0.180) 10765 pmos1v_CDNS_798274645010
+         B (0.022, 0.180) 10875 pmos1v_CDNS_798274645010
+         B (0.022, 0.180) 10645 pmos1v_CDNS_798274645010
+
+INFO:    Texts For SELECT -LABEL ...
+         ========================================================================
+
+INFO:    Texts For EXPAND_TEXT_ORIGIN ...
+         ========================================================================
+
+INFO:    Texts For DFM_TEXT ...
+         ========================================================================
+
+INFO:    Texts For Device Text Model Layer ...
+         ========================================================================
+
+INFO:    Texts For Device Text Property Layer ...
+         ========================================================================
+
+INFO:    Layer Summary(Texts For Connectivity):
+         ----------------------------------------------------------------------------
+             LAYER                       ID       TEXTS
+         ----------------------------------------------------------------------------
+         metal1_conn_text              1064        20
+         nwell_conn_text              10645         5
+         nwell_label                  10765         5
+         nwell_pin                    10875         5
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For SELECT -LABEL):
+         ----------------------------------------------------------------------------
+             LAYER                       ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For EXPAND_TEXT_ORIGIN):
+         ----------------------------------------------------------------------------
+             LAYER                       ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Layer Summary(Texts For DFM_TEXT):
+         ----------------------------------------------------------------------------
+             LAYER                       ID       TEXTS
+         ----------------------------------------------------------------------------
+         ----------------------------------------------------------------------------
+
+INFO:    Expanded Cell Summary
+         M1_PO_CDNS_798274645010 is expanded.
+         M1_NWELL_CDNS_798274645011 is expanded.
+         M1_PSUB_CDNS_798274645012 is expanded.
+         M1_NWELL_CDNS_798274645013 is expanded.
+         pmos1v_CDNS_798274645010 is expanded.
+         pmos1v_CDNS_798274645011 is expanded.
+         nmos1v_CDNS_798274645012 is expanded.
+         nmos1v_CDNS_798274645013 is expanded.
+         pmos1v_CDNS_798274645014 is expanded.
+         pmos1v_CDNS_798274645015 is expanded.
+         pmos1v_CDNS_798274645016 is expanded.
+         nmos1v_CDNS_798274645017 is expanded.
+         nmos1v_CDNS_798274645018 is expanded.
+         nmos1v_CDNS_798274645019 is expanded.
+INFO:    Status: Runset 100% complete as of 2026-12-26 14:44:16   Elapsed: 00:00:02
+         Worker: Active CPUs  Total Mem(MB)  Active Mem(MB)  CPU time(s)
+              0:    1 /   1             23              15            2
+INFO:	 Status: Finishing as of 2026-12-26 14:44:16   Elapsed: 00:00:02   CPU time[s]: 2
+INFO:    Resource usage by worker at exit:
+                  CPU      Elapsed  CPUs       CPU       Peak        Peak engine
+         Worker:  time[s]  time[s]  Allocated  usage[%]  Memory[MB]  Memory[MB]
+              0:        2        2          1     82.44          23           15
+         Worker resource usage  summary: Total CPU[s]: 2  Run duration[s]: 2  Max peak memory[MB]: 23
+         Worker CPU utilization summary: 2 of 2 available CPU seconds (100.00%) with 1 average available CPU(s)
+INFO:    Extraction result: CLEAN (Reporter)
+INFO:    Generating summary in /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/cmos_OEL_Final.sum
+INFO:    All selected rules completed
+         Total CPU Time                    : 2(s)
+         Total Real Time                   : 3(s)
+         Total Original Geometry           : 225(237)
+         Total ERC RuleChecks              : 0
+         Total ERC Results                 : 0 (0)
+INFO:    Pegasus extracted connectivity database creation started
+INFO:    CmdLine: /home/cadence/lnx/pegasus_22/tools.lnx86/Pegasus/bin/64bit/edbToEcdb -kf -edb cmos_OEL_Final_35301.db -ecdb ./ -topcell cmos_OEL_Final -netlist /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/svdb/cmos_OEL_Final.net -layermap /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/svdb/cmos_OEL_Final.ecdbmap -textmap /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/svdb/cmos_OEL_Final.ports -dependmap cmos_OEL_Final.lmap.perc -kvp ifs:gf -lvsfile /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/svdb/cmos_OEL_Final.lvsfile -saveFloatingNets .cmos_OEL_Final.info.softchk 
+INFO:    Opening layer file 'cmos_OEL_Final_35301.db/__layer'...
+INFO:    Loading layer map file '/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/svdb/cmos_OEL_Final.ecdbmap'...
+INFO:    Loading text map file '/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/svdb/cmos_OEL_Final.ports'...
+INFO:    Loading dependency map file 'cmos_OEL_Final.lmap.perc'...
+INFO:    Pre loading edb directory contents...
+INFO:    ECDB file name './/.cmos_OEL_Final.ecdb'...
+INFO:    Loading lvs file '/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/svdb/cmos_OEL_Final.lvsfile'...
+INFO:    Writing db header information...(0s)
+INFO:    Transfering cdl structures to ecdb structures...
+INFO:    Read Netlist (32 threads)...
+INFO:      DONE - (2s)
+INFO:    Process (32 threads)...
+INFO:    Cell(       0): 100% Done...(2s), cmos_OEL_Final                          
+INFO:      DONE - (0s)
+INFO:    Cells creation time: (2s)
+INFO:    Write netlist items...         (2s)
+INFO:    Saving name table to db...
+INFO:    Save device templates to the db...
+INFO:    Save connect rules to the db...
+INFO:    Write calculated header information to the top of file...
+INFO:    Erasing cdl subckts...          (0s)
+
+INFO:    edbToEcdb Header Information:
+  ECDB file version   : 37
+  DevTmpl offset      : 8904
+  Connect offset      : 9004
+  NameTable offset    : 6834
+  Layer Map offset    : 167
+  Cell Start offset   : 6764
+  Cell End offset     : 6834
+  Aux Data offset     : 9308
+  Labels     offset   : 0
+  Layer RW   offset   : 0
+  NVP                 : ifs:0.01 
+  Scale               : 8000
+  GDS Scale           : 2000
+  File size (static)  : 16224
+  File size (dynamic) : 0
+  Cell count          : 1
+  ECDB create time    : 2
+  EDB info            : 10
+  Top Cell            : cmos_OEL_Final
+  EDB info (Trans)    : WRITTEN_64 W_NOT_NET_ORDER 
+
+INFO:    edbToEcdb Sizes written to disk (MB):
+  NameTbl             :     0.002070
+  Layers              :     0.003429
+  Shapes              :     0.001321
+  XYTree              :     0.000906
+  LookUpTbls          :     0.000208
+  Cells               :     0.000081
+  Insts               :     0.000180
+  Ports               :     0.000240
+  Nets                :     0.000088
+  Pins                :     0.000022
+  Labels              :     0.000196
+  DevTmpl             :     0.000100
+  Connect             :     0.000300
+  Header              :     0.000167
+  AuxData             :     0.006914
+  NvnLabels           :     0.000002
+---------------------------------
+  Total               :     0.016224
+
+INFO:    Manager summary: CPU(s): 1 Elapsed(s): 2 Peak memory(MB): 200.58
+INFO:    Pegasus extracted connectivity database creation completed. 2026-12-26 14:44:19
+
+
+INFO:    Creating annotated GDS ...
+INFO:    Library name: cmos_OEL_Final_35301
+INFO:    GDSII file name: /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/svdb/cmos_OEL_Final.agf
+INFO:    Cells to be written out: cmos_OEL_Final
+INFO:    Source Library: cmos_OEL_Final_35301
+INFO:    Status: Task in progress ...
+INFO:    Pegasus creating annotated GDS completed. 2026-12-26 14:44:17
+INFO:    Pegasus REPORTDB creation started...
+INFO:    Processing file cmos_OEL_Final.rep
+INFO:    Manager summary: CPU(s): 0 Elapsed(s): 0 Peak memory(MB): 0.00
+INFO:    Pegasus REPORTDB creation completed. 2026-12-26 14:44:20
+
+
+INFO:    Comparing netlists ...
+INFO:    Setup VLDB (0s)
+INFO:    Init sch rules (0s)
+INFO:    Init lay rules (0s)
+INFO:    Init structures (0s)
+INFO:    Set cells to delete (0s)
+INFO:    Check expand on pin error (0s)
+INFO:    Reading schematic network
+INFO:     inputting cdl netlist /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/netlist...
+WARNING (NVN-13002): *.BIPOLAR is not supported.
+WARNING (NVN-13002): *.RESI is not supported.
+WARNING (NVN-13002): *.RESVAL is not supported.
+WARNING (NVN-13002): *.CAPVAL is not supported.
+WARNING (NVN-13002): *.DIOPERI is not supported.
+WARNING (NVN-13002): *.DIOAREA is not supported.
+WARNING (NVN-13002): *.EQUATION is not supported.
+WARNING (NVN-13003): "*.SCALE" is not supported. Use ".OPTION SCALE" instead or specify  'lvs_cdn_flow_options -cdl_use_scale' in the rule file.
+INFO:     finished loading cdl netlist /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/netlist (0s)
+INFO:     commit cdl netlist(s)...
+INFO:     finished committing cdl netlists (0s)
+INFO:    Post sch netlist rule processing (0s)
+INFO:    Reading layout network
+INFO:     inputting (fast parser) cdl netlist  /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/svdb/cmos_OEL_Final.net...
+INFO:     finished loading cdl netlist /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/svdb/cmos_OEL_Final.net (0s)
+INFO:     commit cdl netlist(s)...
+INFO:     finished committing cdl netlists (0s)
+INFO:    Post lay netlist rule processing (0s)
+INFO:    Processing blackBox rules (0s)
+INFO:    Processing bindings (0s)
+INFO:    Commit sch verilog netlist (0s)
+INFO:    Commit lay verilog netlist (0s)
+INFO:    Erase netlist data (0s)
+INFO:    Set blackbox cells (0s)
+INFO:    Sch put cells in memory (0s)
+INFO:    Sch update netlist rules (0s)
+INFO:    Sch set devices to delete (0s)
+INFO:    Sch adjust device pins (0s)
+INFO:    Sch calc hier order (0s)
+INFO:    Sch process inherited connections (0s)
+INFO:    Sch generate qrc files (0s)
+INFO:    Sch handle global pins (0s)
+INFO:    Sch apply rule actions with processed netlist (0s)
+INFO:    Sch process cell supply (0s)
+INFO:    Lay put cells in memory (0s)
+INFO:    Lay update netlist rules (0s)
+INFO:    Lay set devices to delete (0s)
+INFO:    Lay calc hier order (0s)
+INFO:    Lay process inherited connections (0s)
+INFO:    Lay generate qrc files (0s)
+INFO:    Lay handle global pins (0s)
+INFO:    Lay apply rule actions with processed netlist (0s)
+INFO:    Lay process cell supply (0s)
+INFO:    Check if interposer flow (0s)
+INFO:    Check binding file (0s)
+INFO:    Set topcell global pin indicator (0s)
+INFO:    Calculate preserve parameterized cells (0s)
+INFO:    Check generic device bindings (0s)
+INFO:    Calculate primitive device bindings (0s)
+INFO:    Remove unused device parameters (0s)
+INFO:    Set instances to flatten inside cells (0s)
+INFO:    Calculate parameters (0s)
+INFO:    Start sch normalization (0s)
+INFO:    Start lay normalization (0s)
+INFO:    Calculate primitive device bindings (2nd time) (0s)
+INFO:    Finalize binding (0s)
+INFO:    Sch join nets (0s)
+INFO:    Sch setup hier normalization (0s)
+INFO:    Sch remove feedthroughs and black box cell instances (0s)
+INFO:    Sch remove identical pins (0s)
+INFO:    Sch calc connection counts (0s)
+INFO:    Run genHierCells (0s)
+INFO:    Reset normalization flags (0s)
+INFO:    Lay join nets (0s)
+INFO:    Lay setup hier normalization (0s)
+INFO:    Lay remove feedthroughs and black box cell instances (0s)
+INFO:    Lay remove identical pins (0s)
+INFO:    Lay calc connection counts (0s)
+INFO:    Normalize sch (0s)
+INFO:    Read in color file (0s)
+INFO:    Set scale factor per cell (0s)
+INFO:    Setup property init rules (0s)
+INFO:    Write sch vldb file (0s)
+INFO:    Write lay vldb file (0s)
+INFO:    Apply preserve parameterized cells (0s)
+INFO:    Cleanup after VLDB processing (0s)
+WARNING (NVN-15002): Rule 'lvs_recognize_gates -all' was set, but either
+           the power net or the ground net (or both) was missing as follows.
+               schematic power
+               schematic ground
+               layout power
+               layout ground
+           Rule 'lvs_recognize_gates -all' requires both power and ground nets to operate.
+           These can be identified using rules 'lvs_power_name' and 'lvs_ground_name'.
+           Resetting rule to 'lvs_recognize_gates -simple'
+INFO (NVN-10007): Found ecdb file .cmos_OEL_Final.ecdb, will use during comparison.
+
+INFO:    Cell comparison output format:
+            <Comparing|Top Cell> <Layout Cell> vs <Schematic Cell>
+               <Layout instances> insts vs <Schematic instances> insts  (<Time>)-<Status>
+
+         Top Cell  cmos_OEL_Final vs cmos_OEL_Final
+            8 insts vs 8 insts . . . . . . . . . . . . . . . . . . . . . . . . (0s)-match
+
+INFO:    Generating the LVS report...
+           Report Init (0s)
+           Load common queries (0s)
+           Create report (0s)
+           Cleanup (0s)
+INFO:    Report finished
+
+INFO:    Extraction Run Summary
+         Total CPU Time        : 2(s)
+         Total Real Time       : 3(s)
+         Peak Memory Used      : 24.00(M)
+
+
+INFO:    NVN Run Summary
+         Total CPU Time        : 1(s)
+         Total Real Time       : 2(s)
+         Peak Memory Used      : 254.06(M)
+
+
+INFO:    LVS Summary
+         Total CPU Time        : 3(s)
+         Total Real Time       : 5(s)
+         Peak Memory Used      : 254.06(M)
+
+    ########################################################
+    #                                                      #
+    # Run Result             : MATCH                       #
+    #                                                      #
+    # Run Summary            : [INFO]  ERC Results: Empty  #
+    #                        : [INFO]  Extraction Clean    #
+    #                                                      #
+    # ERC Summary File       : cmos_OEL_Final.sum          #
+    # Extraction Report File : cmos_OEL_Final.rep          #
+    # Comparison Report File : cmos_OEL_Final.rep.cls      #
+    #                                                      #
+    ########################################################
+
+
+INFO:    Creating cross reference database ...
+INFO:    Manager summary: CPU(s): 1 Elapsed(s): 0 Peak memory(MB): 76.56
+INFO:    Checking in all SoftShare licenses.
+INFO:    Creating cross reference database completed. Sat Dec 26 14:44:24 2026
+
+
+Pegasus finished normally. 2026-12-26 14:44:24
+
+

@@ -1,0 +1,36 @@
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  VLSI_B_FALL26_27_G6_dipto
+* Top Cell Name: cmos_NOR_dipto
+* View Name:     schematic
+* Netlisted on:  Oct 16 04:16:56 2026
+************************************************************************
+
+*.BIPOLAR
+*.RESI = 2000 
+*.RESVAL
+*.CAPVAL
+*.DIOPERI
+*.DIOAREA
+*.EQUATION
+*.SCALE METER
+*.MEGA
+.PARAM
+
+
+
+************************************************************************
+* Library Name: VLSI_B_FALL26_27_G6_dipto
+* Cell Name:    cmos_NOR_dipto
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT cmos_NOR_dipto A B GND VDD Y
+*.PININFO A:I B:I GND:B VDD:B Y:B
+MPM1 Y B net4 VDD g45p1svt m=1 l=45n w=120n
+MPM0 net4 A VDD VDD g45p1svt m=1 l=45n w=120n
+MNM1 Y B GND GND g45n1svt m=1 l=45n w=120n
+MNM0 Y A GND GND g45n1svt m=1 l=45n w=120n
+.ENDS
+

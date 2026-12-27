@@ -1,0 +1,1 @@
+VLSI_B_FALL26_27_G6_dipto cmos_inverter_dipto_LAB2 layout cmos_inverter_dipto_LAB2

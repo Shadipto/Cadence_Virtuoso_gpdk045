@@ -1,0 +1,12 @@
+# XXXX: Instance Cross Reference (ixf) (File format 1)
+# XXXX: Layout Primary cmos_AOI21_dipto
+# XXXX: End of header.
+% MP 4 MP 4
+% MN 4 MN 4
+% cmos_AOI21_dipto 6 cmos_AOI21_dipto 6
+0 M4 0 MPM2  
+0 M5 0 MPM1  
+0 M3 0 MPM0  
+0 M2 0 MNM2  
+0 M0 0 MNM1  
+0 M1 0 MNM0  

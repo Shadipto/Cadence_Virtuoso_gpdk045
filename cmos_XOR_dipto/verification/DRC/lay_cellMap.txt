@@ -1,0 +1,2 @@
+VLSI_B_FALL26_27_G6_dipto cmos_XOR_dipto layout cmos_XOR_dipto
+VLSI_B_FALL26_27_G6_dipto cmos_NOT_dipto layout cmos_NOT_dipto

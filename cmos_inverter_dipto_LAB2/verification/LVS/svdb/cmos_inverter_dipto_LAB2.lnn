@@ -1,0 +1,7 @@
+# SVDB: Layout Netlist Names (lnn)
+# SVDB: Layout Primary cmos_inverter_dipto_LAB2
+% cmos_inverter_dipto_LAB2 4
+1 IN
+2 GND
+3 OUT
+4 VDD

@@ -1,0 +1,14 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "cmos_trisate_inverter_dipto"
+  repList "auCdl schematic"
+  stopList "auCdl"
+  hierDelim "."
+  netlistDir "/home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_trisate_inverter_dipto/verification/LVS/"
+ )
+( model
+( "VLSI_B_FALL26_27_G6_dipto/cmos_trisate_inverter_dipto/schematic" "cmos_trisate_inverter_dipto" )
+ )
+( "cmos_trisate_inverter_dipto" "ihnl/cds0/map" )
+ )

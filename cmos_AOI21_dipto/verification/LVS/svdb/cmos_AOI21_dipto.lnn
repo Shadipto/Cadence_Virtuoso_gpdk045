@@ -1,0 +1,9 @@
+# SVDB: Layout Netlist Names (lnn)
+# SVDB: Layout Primary cmos_AOI21_dipto
+% cmos_AOI21_dipto 6
+1 C
+2 B
+3 A
+4 GND
+5 OUT
+6 VDD

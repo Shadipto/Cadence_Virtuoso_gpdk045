@@ -1,0 +1,9 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary cmos_OEL_Final
+A 3 A 2950 2510 metal1_conn
+GND 6 GND 3275 60 metal1_conn
+Y 7 Y 6490 3280 metal1_conn
+D 1 D 3615 2200 metal1_conn
+C 2 C 3390 2770 metal1_conn
+B 5 B 480 3310 metal1_conn
+VDD 8 VDD 3275 6490 metal1_conn

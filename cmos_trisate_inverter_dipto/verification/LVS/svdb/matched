@@ -1,0 +1,35 @@
+##############################################################################################################
+#####  
+#####                                       Pegasus LVS COMPARISON
+#####  
+#####  Version                       :   22.24-s003
+#####  NVN Run Start                 :   Fri Oct 16 18:45:01 2026
+#####  ERC Summary File              :   cmos_trisate_inverter_dipto.sum
+#####  Extraction Report File        :   cmos_trisate_inverter_dipto.rep
+#####  Comparison Report File        :   cmos_trisate_inverter_dipto.rep.cls
+#####  Top Cell                      :   cmos_trisate_inverter_dipto  <vs>  cmos_trisate_inverter_dipto
+#####  
+#####  Run Result                    :   MATCH
+#####  
+#####  Run Summary                   :   [INFO]  ERC Results: Empty
+#####                                :   [INFO]  Extraction Clean
+#####  
+#####  Layout Design                 :   VLSI_B_FALL26_27_G6_dipto cmos_trisate_inverter_dipto layout
+#####  Schematic File                :   /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_trisate_inverter_dipto/verification/LVS/cmos_trisate_inverter_dipto.cdl (cdl)
+#####  Rules File                    :   /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_trisate_inverter_dipto/verification/LVS/.technology.rul
+#####  Filtered Devices File         :   cmos_trisate_inverter_dipto.rep.cfr
+#####  Pin Swap File                 :   cmos_trisate_inverter_dipto.rep.cps
+#####  
+#####  Extraction CPU Time           :   0h 0m 2s - (2s)
+#####  Extraction Exec Time          :   0h 0m 2s - (2s)
+#####  Extraction Peak Memory Usage  :   24.00MB
+#####  NVN CPU Time                  :   0h 0m 1s - (1s)                 
+#####  NVN Exec Time                 :   0h 0m 1s - (1s)                 
+#####  NVN Peak Memory Usage         :   261.13MB
+#####  LVS Total CPU Time            :   0h 0m 3s - (3s)                 
+#####  LVS Total Exec Time           :   0h 0m 3s - (3s)                 
+#####  LVS Total Peak Memory Usage   :   261.13MB
+#####  
+##############################################################################################################
+
+

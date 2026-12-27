@@ -1,0 +1,7 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary cmos_AND_dipto
+A 3 A 60 4940 metal1_conn
+VDD 6 VDD 2585 6520 metal1_conn
+GND 4 GND 2585 60 metal1_conn
+B 2 B 60 1650 metal1_conn
+Y 5 Y 5110 3290 metal1_conn

@@ -1,0 +1,10 @@
+Pegasus 22.24-s003 tmSRG02AvU+v8N52fET4aQ 2026-11-20 22:36:10 36039 cadence
+Copyright 2023 Cadence Design Systems, Inc.
+All rights reserved worldwide.
+
+INFO:    Command Line Options: --log_dir LOGS -top_cell cmos_dynamic_inverter_dipto -ui_data --control /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_dynamic_inverter_dipto/verification/DRC/pegasusdrcctl /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_dynamic_inverter_dipto/verification/DRC/.technology.rul
+INFO:    Launch host CPU: Model: Intel(R) Xeon(R) CPU E5-2440 v2 @ 1.90GHz, OS: Red Hat Enterprise Linux Server release 7.9 (Maipo), Logical cores: 32, Physical cores: 16, Cache: 20480 KB, CPU Speed: 1200.02 MHz
+         Launch host Memory: MemTotal: 193212 MB,  MemFree: 5219 MB,  SwapTotal: 95367 MB,  SwapFree: 95361 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 715 MB
+INFO:    Current path: /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_dynamic_inverter_dipto/verification/DRC
+INFO:    Run directory same as current path
+INFO:    Log directory: /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_dynamic_inverter_dipto/verification/DRC/LOGS

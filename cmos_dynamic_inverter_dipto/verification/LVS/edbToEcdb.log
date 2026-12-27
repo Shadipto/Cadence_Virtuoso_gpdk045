@@ -1,0 +1,17 @@
+
+/home/cadence/lnx/pegasus_22/tools.lnx86/Pegasus/bin/64bit/edbToEcdb Output Summary
+========================================================================
+
+Delete EDB      : N
+EDB Library dir : cmos_dynamic_inverter_dipto_38563.db
+ECDB dir        : ./
+Top Cell        : cmos_dynamic_inverter_dipto
+CDL netlist     : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_dynamic_inverter_dipto/verification/LVS/svdb/cmos_dynamic_inverter_dipto.net
+Layer map file  : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_dynamic_inverter_dipto/verification/LVS/svdb/cmos_dynamic_inverter_dipto.ecdbmap
+Text map file   : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_dynamic_inverter_dipto/verification/LVS/svdb/cmos_dynamic_inverter_dipto.ports
+Dependency map  : cmos_dynamic_inverter_dipto.lmap.perc
+Lvs file        : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_dynamic_inverter_dipto/verification/LVS/svdb/cmos_dynamic_inverter_dipto.lvsfile
+Float net file  : .cmos_dynamic_inverter_dipto.info.softchk
+threads         : 32
+debug           : 0
+Source Library  : cmos_dynamic_inverter_dipto_38563

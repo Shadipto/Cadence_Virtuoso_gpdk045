@@ -1,0 +1,8 @@
+CADENCE IHNL11140
+$model
+VLSI_B_FALL26_27_G6_dipto/cmos_AND_OR_using_NAND/schematic cmos_AND_OR_using_NAND
+$endmodel
+$net
+$endnet
+$param
+$endparam

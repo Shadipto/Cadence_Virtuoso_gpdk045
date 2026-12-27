@@ -1,0 +1,17 @@
+
+/home/cadence/lnx/pegasus_22/tools.lnx86/Pegasus/bin/64bit/edbToEcdb Output Summary
+========================================================================
+
+Delete EDB      : N
+EDB Library dir : cmos_OEL_Final_35301.db
+ECDB dir        : ./
+Top Cell        : cmos_OEL_Final
+CDL netlist     : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/svdb/cmos_OEL_Final.net
+Layer map file  : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/svdb/cmos_OEL_Final.ecdbmap
+Text map file   : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/svdb/cmos_OEL_Final.ports
+Dependency map  : cmos_OEL_Final.lmap.perc
+Lvs file        : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_OEL_Final/verification/LVS/svdb/cmos_OEL_Final.lvsfile
+Float net file  : .cmos_OEL_Final.info.softchk
+threads         : 32
+debug           : 0
+Source Library  : cmos_OEL_Final_35301

@@ -1,0 +1,10 @@
+Pegasus 22.24-s003 tmSRG02AvU+v8N52fET4aQ 2026-10-16 01:32:59 17113 cadence
+Copyright 2023 Cadence Design Systems, Inc.
+All rights reserved worldwide.
+
+INFO:    Command Line Options: -lvs -top_cell cmos_inverter_dipto_LAB2 -log_dir LOGS -source_top_cell cmos_inverter_dipto_LAB2 -spice /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_inverter_dipto_LAB2/verification/LVS/cmos_inverter_dipto_LAB2.spi -qrc_data -control /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_inverter_dipto_LAB2/verification/LVS/pegasuslvsctl -ui_data -gdb_data /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_inverter_dipto_LAB2/verification/LVS/.technology.rul
+INFO:    Launch host CPU: Model: Intel(R) Xeon(R) CPU E5-2440 v2 @ 1.90GHz, OS: Red Hat Enterprise Linux Server release 7.9 (Maipo), Logical cores: 32, Physical cores: 16, Cache: 20480 KB, CPU Speed: 1200.14 MHz
+         Launch host Memory: MemTotal: 193212 MB,  MemFree: 5841 MB,  SwapTotal: 95367 MB,  SwapFree: 95361 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 715 MB
+INFO:    Current path: /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_inverter_dipto_LAB2/verification/LVS
+INFO:    Run directory same as current path
+INFO:    Log directory: /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_inverter_dipto_LAB2/verification/LVS/LOGS

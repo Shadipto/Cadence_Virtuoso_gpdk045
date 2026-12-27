@@ -1,0 +1,18 @@
+# XXXX: Instance Cross Reference (ixf) (File format 1)
+# XXXX: Layout Primary cmos_2x1MUX_dipto
+# XXXX: End of header.
+% MP 4 MP 4
+% MN 4 MN 4
+% cmos_2x1MUX_dipto 6 cmos_2x1MUX_dipto 6
+0 M6 0 MPM5 X
+0 M11 0 MPM4 X
+0 M10 0 MPM3 X
+0 M7 0 MPM2 X
+0 M9 0 MPM1 X
+0 M8 0 MPM0 X
+0 M0 0 MNM5  
+0 M5 0 MNM4  
+0 M4 0 MNM3  
+0 M3 0 MNM2  
+0 M1 0 MNM1  
+0 M2 0 MNM0  

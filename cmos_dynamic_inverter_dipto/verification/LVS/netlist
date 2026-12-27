@@ -1,0 +1,35 @@
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  VLSI_B_FALL26_27_G6_dipto
+* Top Cell Name: cmos_dynamic_inverter_dipto
+* View Name:     schematic
+* Netlisted on:  Nov 20 22:37:57 2026
+************************************************************************
+
+*.BIPOLAR
+*.RESI = 2000 
+*.RESVAL
+*.CAPVAL
+*.DIOPERI
+*.DIOAREA
+*.EQUATION
+*.SCALE METER
+*.MEGA
+.PARAM
+
+
+
+************************************************************************
+* Library Name: VLSI_B_FALL26_27_G6_dipto
+* Cell Name:    cmos_dynamic_inverter_dipto
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT cmos_dynamic_inverter_dipto EN GND IN OUT VDD
+*.PININFO EN:B GND:B IN:B OUT:B VDD:B
+MPM0 OUT EN VDD VDD g45p1svt m=1 l=45n w=120n
+MNM1 net5 EN GND GND g45n1svt m=1 l=45n w=120n
+MNM0 OUT IN net5 GND g45n1svt m=1 l=45n w=120n
+.ENDS
+

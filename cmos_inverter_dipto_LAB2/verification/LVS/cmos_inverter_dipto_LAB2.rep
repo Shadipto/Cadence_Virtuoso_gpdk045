@@ -1,0 +1,28 @@
+			*****************************************************
+			**                                                 **
+			**                L V S  R E P O R T               **
+			**                                                 **
+			*****************************************************
+
+
+Report File Name         : cmos_inverter_dipto_LAB2.rep
+ERC Summary File         : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_inverter_dipto_LAB2/verification/LVS/cmos_inverter_dipto_LAB2.sum
+LVS Comparison Report    : cmos_inverter_dipto_LAB2.rep.cls
+LVS Softchk Report       : cmos_inverter_dipto_LAB2.softchk
+Layout Name              : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_inverter_dipto_LAB2/verification/LVS/cmos_inverter_dipto_LAB2.gds.gz ("cmos_inverter_dipto_LAB2")
+User Name                : user_24
+Creation Time            : Thu Nov 19 23:37:50 2026
+Current directory        : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_inverter_dipto_LAB2/verification/LVS
+Pegasus Version          : 22.24-s003 Tue Jun 27 17:22:55 PDT 2023
+
+
+			*****************************************************
+			**                                                 **
+			**            D E V E X T  R E P O R T             **
+			**                                                 **
+			*****************************************************
+
+
+    LVS_SOFTCHK psubstrate -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK nwell_conn -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK Nburied -TYPE CONTACT   Total Result        0 (       0)

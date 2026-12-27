@@ -1,0 +1,8 @@
+CADENCE IHNL11140
+$model
+VLSI_B_FALL26_27_G6_dipto/cmos_trisate_inverter_dipto/schematic cmos_trisate_inverter_dipto
+$endmodel
+$net
+$endnet
+$param
+$endparam

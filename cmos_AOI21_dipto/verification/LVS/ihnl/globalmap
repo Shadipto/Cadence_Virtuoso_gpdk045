@@ -1,0 +1,8 @@
+CADENCE IHNL11140
+$model
+VLSI_B_FALL26_27_G6_dipto/cmos_AOI21_dipto/schematic cmos_AOI21_dipto
+$endmodel
+$net
+$endnet
+$param
+$endparam

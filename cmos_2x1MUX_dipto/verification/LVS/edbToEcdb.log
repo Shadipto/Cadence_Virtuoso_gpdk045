@@ -1,0 +1,17 @@
+
+/home/cadence/lnx/pegasus_22/tools.lnx86/Pegasus/bin/64bit/edbToEcdb Output Summary
+========================================================================
+
+Delete EDB      : N
+EDB Library dir : cmos_2x1MUX_dipto_15461.db
+ECDB dir        : ./
+Top Cell        : cmos_2x1MUX_dipto
+CDL netlist     : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_2x1MUX_dipto/verification/LVS/svdb/cmos_2x1MUX_dipto.net
+Layer map file  : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_2x1MUX_dipto/verification/LVS/svdb/cmos_2x1MUX_dipto.ecdbmap
+Text map file   : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_2x1MUX_dipto/verification/LVS/svdb/cmos_2x1MUX_dipto.ports
+Dependency map  : cmos_2x1MUX_dipto.lmap.perc
+Lvs file        : /home/user_24/Fall2627_G6/VLSI_B_FALL26_27_G6_dipto/cmos_2x1MUX_dipto/verification/LVS/svdb/cmos_2x1MUX_dipto.lvsfile
+Float net file  : .cmos_2x1MUX_dipto.info.softchk
+threads         : 32
+debug           : 0
+Source Library  : cmos_2x1MUX_dipto_15461

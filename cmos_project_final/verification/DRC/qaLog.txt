@@ -1,0 +1,1719 @@
+12/27/2026 04:00:53 (643803-3739824896 pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:00:53 (643803-3739824896): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:00:53 (643803-3739824896): Process ID 37173
+12/27/2026 04:00:53 (643803-3739824896): Creating a new job ...
+12/27/2026 04:00:53 (643803-3739824896): Validating server path: 
+12/27/2026 04:00:53 (643803-3739824896): Server path validation status: 0
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of sleep time value of 0.
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:00:53 (643803-3739824896):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:00:53 (643803-3739824896):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:00:53 (643803-3739824896): Job creation completed with status 0 (time 0).
+12/27/2026 04:00:53 (643803-3739824896): Creating a new job ...
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of sleep time value of 0.
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:00:53 (643803-3739824896):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:00:53 (643803-3739824896):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:00:53 (643803-3739824896): Job creation completed with status 0 (time 0).
+12/27/2026 04:00:53 (643803-3739824896): Creating a new job ...
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of sleep time value of 0.
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:00:53 (643803-3739824896):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:00:53 (643803-3739824896):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:00:53 (643803-3739824896): Job creation completed with status 0 (time 0).
+12/27/2026 04:00:53 (643803-3739824896): Creating a new job ...
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of sleep time value of 0.
+12/27/2026 04:00:53 (643803-3739824896):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:00:53 (643803-3739824896):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:00:53 (643803-3739824896):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:00:53 (643803-3739824896): Job creation completed with status 0 (time 0).
+12/27/2026 04:00:53 (643803-3739824896): Initialization completed with status 0 (time 0).
+12/27/2026 04:00:59 (643803-3739824896): Exit started ....
+12/27/2026 04:00:59 (643803-3739824896): Exit completed with status 0 (time 0).
+12/27/2026 04:01:00 (494522-3613825920 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:01:00 (494522-3613825920): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:01:00 (494522-3613825920): Process ID 37398
+12/27/2026 04:01:00 (494522-3613825920): Creating a new job ...
+12/27/2026 04:01:00 (494522-3613825920): Validating server path: 
+12/27/2026 04:01:00 (494522-3613825920): Server path validation status: 0
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of sleep time value of 0.
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:01:00 (494522-3613825920):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:01:00 (494522-3613825920):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:01:00 (494522-3613825920): Job creation completed with status 0 (time 0).
+12/27/2026 04:01:00 (494522-3613825920): Creating a new job ...
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of sleep time value of 0.
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:01:00 (494522-3613825920):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:01:00 (494522-3613825920):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:01:00 (494522-3613825920): Job creation completed with status 0 (time 0).
+12/27/2026 04:01:00 (494522-3613825920): Creating a new job ...
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of sleep time value of 0.
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:01:00 (494522-3613825920):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:01:00 (494522-3613825920):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:01:00 (494522-3613825920): Job creation completed with status 0 (time 0).
+12/27/2026 04:01:00 (494522-3613825920): Creating a new job ...
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of sleep time value of 0.
+12/27/2026 04:01:00 (494522-3613825920):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:01:00 (494522-3613825920):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:01:00 (494522-3613825920):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:01:00 (494522-3613825920): Job creation completed with status 0 (time 0).
+12/27/2026 04:01:00 (494522-3613825920): Initialization completed with status 0 (time 0).
+12/27/2026 04:01:02 (494522-3613825920): Exit started ....
+12/27/2026 04:01:02 (494522-3613825920): Exit completed with status 0 (time 0).
+12/27/2026 04:01:03 (628541-3051678592 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:01:03 (628541-3051678592): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:01:03 (628541-3051678592): Process ID 37558
+12/27/2026 04:01:03 (628541-3051678592): Creating a new job ...
+12/27/2026 04:01:03 (628541-3051678592): Validating server path: 
+12/27/2026 04:01:03 (628541-3051678592): Server path validation status: 0
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of sleep time value of 0.
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:01:03 (628541-3051678592):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:01:03 (628541-3051678592):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:01:03 (628541-3051678592): Job creation completed with status 0 (time 0).
+12/27/2026 04:01:03 (628541-3051678592): Creating a new job ...
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of sleep time value of 0.
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:01:03 (628541-3051678592):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:01:03 (628541-3051678592):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:01:03 (628541-3051678592): Job creation completed with status 0 (time 0).
+12/27/2026 04:01:03 (628541-3051678592): Creating a new job ...
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of sleep time value of 0.
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:01:03 (628541-3051678592):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:01:03 (628541-3051678592):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:01:03 (628541-3051678592): Job creation completed with status 0 (time 0).
+12/27/2026 04:01:03 (628541-3051678592): Creating a new job ...
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of sleep time value of 0.
+12/27/2026 04:01:03 (628541-3051678592):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:01:03 (628541-3051678592):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:01:03 (628541-3051678592):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:01:03 (628541-3051678592): Job creation completed with status 0 (time 0).
+12/27/2026 04:01:03 (628541-3051678592): Initialization completed with status 0 (time 0).
+12/27/2026 04:01:04 (628541-3051678592): FeatureExists started ....
+12/27/2026 04:01:04 (628541-3051678592): Check-out started ....
+12/27/2026 04:01:04 (628541-3051678592): Testing only for the validity of feature Pegasus_CPU_Accel 22.200...
+12/27/2026 04:01:04 (628541-3051678592): Validity test completed with status -5.
+12/27/2026 04:01:04 (628541-3051678592): Check-out completed with status -5 (time 0).
+12/27/2026 04:01:04 (628541-3051678592): FeatureExists of Pegasus_CPU_Accel completed with status -5 (time 0).
+12/27/2026 04:01:04 (628541-3051678592): FeatureExists started ....
+12/27/2026 04:01:04 (628541-3051678592): Check-out started ....
+12/27/2026 04:01:04 (628541-3051678592): Testing only for the validity of feature Pegasus_DRC_SP 22.200...
+12/27/2026 04:01:04 (628541-3051678592): Validity test completed with status -5.
+12/27/2026 04:01:04 (628541-3051678592): Check-out completed with status -5 (time 0).
+12/27/2026 04:01:04 (628541-3051678592): FeatureExists of Pegasus_DRC_SP completed with status -5 (time 0).
+12/27/2026 04:01:04 (628541-3051678592): Check-out (Increment) started ....
+12/27/2026 04:01:04 (628541-3051678592): Checking out 1 license(s) for Pegasus_DRC 22.200...
+12/27/2026 04:01:04 (628541-3051678592):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 3F099426E9EDDBB8978E ')
+12/27/2026 04:01:04 (628541-3051678592): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 04:01:04 (628541-3051678592): FeatureExists started ....
+12/27/2026 04:01:04 (628541-3051678592): Check-out started ....
+12/27/2026 04:01:04 (628541-3051678592): Testing only for the validity of feature Pegasus_mature_node 22.200...
+12/27/2026 04:01:04 (628541-3051678592): Validity test completed with status -5.
+12/27/2026 04:01:04 (628541-3051678592): Check-out completed with status -5 (time 0).
+12/27/2026 04:01:04 (628541-3051678592): FeatureExists of Pegasus_mature_node completed with status -5 (time 0).
+12/27/2026 04:01:04 (628541-3051678592): FeatureExists started ....
+12/27/2026 04:01:04 (628541-3051678592): Check-out started ....
+12/27/2026 04:01:04 (628541-3051678592): Testing only for the validity of feature Pegasus_16nm 22.200...
+12/27/2026 04:01:04 (628541-3051678592): Validity test completed with status 0.
+12/27/2026 04:01:04 (628541-3051678592): Check-out completed with status 0 (time 0).
+12/27/2026 04:01:04 (628541-3051678592): FeatureExists of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 04:01:04 (628541-3051678592): Added Pegasus_16nm,22.200000 entry with status 0 to feature exists cache
+12/27/2026 04:01:04 (628541-3051678592): Check-out (Increment) started ....
+12/27/2026 04:01:04 (628541-3051678592): Creating a new job ...
+12/27/2026 04:01:04 (628541-3051678592): Validating server path: 5280@cadence
+12/27/2026 04:01:04 (628541-3051678592): Server path validation status: 0
+12/27/2026 04:01:04 (628541-3051678592):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:01:04 (628541-3051678592):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:01:04 (628541-3051678592):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:01:04 (628541-3051678592):   Configuration of sleep time value of 0.
+12/27/2026 04:01:04 (628541-3051678592):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:01:04 (628541-3051678592):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:01:04 (628541-3051678592):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:01:04 (628541-3051678592): Job creation completed with status 0 (time 0).
+12/27/2026 04:01:04 (628541-3051678592): Checking out 1 license(s) for Pegasus_16nm 22.200...
+12/27/2026 04:01:04 (628541-3051678592):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 DF4964A6198E7CCD8226 ')
+12/27/2026 04:01:04 (628541-3051678592): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 04:01:06 (628541-3051678592): Exit started ....
+12/27/2026 04:01:06 (628541-3051678592): Check-in (Increment) of Pegasus_DRC completed with status 0 (time 0).
+12/27/2026 04:01:06 (628541-3051678592): Creating a new job ...
+12/27/2026 04:01:06 (628541-3051678592): Validating server path: 5280@cadence
+12/27/2026 04:01:06 (628541-3051678592): Server path validation status: 0
+12/27/2026 04:01:06 (628541-3051678592):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:01:06 (628541-3051678592):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:01:06 (628541-3051678592):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:01:06 (628541-3051678592):   Configuration of sleep time value of 0.
+12/27/2026 04:01:06 (628541-3051678592):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:01:06 (628541-3051678592):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:01:06 (628541-3051678592):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:01:06 (628541-3051678592): Job creation completed with status 0 (time 0).
+12/27/2026 04:01:06 (628541-3051678592): Check-in (Increment) of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 04:01:06 (628541-3051678592): Exit completed with status 0 (time 0).
+12/27/2026 04:04:08 (999713-3181179648 pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:04:08 (999713-3181179648): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:04:08 (999713-3181179648): Process ID 38135
+12/27/2026 04:04:08 (999713-3181179648): Creating a new job ...
+12/27/2026 04:04:08 (999713-3181179648): Validating server path: 
+12/27/2026 04:04:08 (999713-3181179648): Server path validation status: 0
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of sleep time value of 0.
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:04:08 (999713-3181179648):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:04:08 (999713-3181179648):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:04:08 (999713-3181179648): Job creation completed with status 0 (time 0).
+12/27/2026 04:04:08 (999713-3181179648): Creating a new job ...
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of sleep time value of 0.
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:04:08 (999713-3181179648):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:04:08 (999713-3181179648):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:04:08 (999713-3181179648): Job creation completed with status 0 (time 0).
+12/27/2026 04:04:08 (999713-3181179648): Creating a new job ...
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of sleep time value of 0.
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:04:08 (999713-3181179648):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:04:08 (999713-3181179648):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:04:08 (999713-3181179648): Job creation completed with status 0 (time 0).
+12/27/2026 04:04:08 (999713-3181179648): Creating a new job ...
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of sleep time value of 0.
+12/27/2026 04:04:08 (999713-3181179648):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:04:08 (999713-3181179648):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:04:08 (999713-3181179648):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:04:08 (999713-3181179648): Job creation completed with status 0 (time 0).
+12/27/2026 04:04:08 (999713-3181179648): Initialization completed with status 0 (time 0).
+12/27/2026 04:04:15 (999713-3181179648): Exit started ....
+12/27/2026 04:04:15 (999713-3181179648): Exit completed with status 0 (time 0).
+12/27/2026 04:04:16 (884363-4148243328 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:04:16 (884363-4148243328): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:04:16 (884363-4148243328): Process ID 38573
+12/27/2026 04:04:16 (884363-4148243328): Creating a new job ...
+12/27/2026 04:04:16 (884363-4148243328): Validating server path: 
+12/27/2026 04:04:16 (884363-4148243328): Server path validation status: 0
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of sleep time value of 0.
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:04:16 (884363-4148243328):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:04:16 (884363-4148243328):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:04:16 (884363-4148243328): Job creation completed with status 0 (time 0).
+12/27/2026 04:04:16 (884363-4148243328): Creating a new job ...
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of sleep time value of 0.
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:04:16 (884363-4148243328):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:04:16 (884363-4148243328):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:04:16 (884363-4148243328): Job creation completed with status 0 (time 0).
+12/27/2026 04:04:16 (884363-4148243328): Creating a new job ...
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of sleep time value of 0.
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:04:16 (884363-4148243328):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:04:16 (884363-4148243328):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:04:16 (884363-4148243328): Job creation completed with status 0 (time 0).
+12/27/2026 04:04:16 (884363-4148243328): Creating a new job ...
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of sleep time value of 0.
+12/27/2026 04:04:16 (884363-4148243328):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:04:16 (884363-4148243328):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:04:16 (884363-4148243328):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:04:16 (884363-4148243328): Job creation completed with status 0 (time 0).
+12/27/2026 04:04:16 (884363-4148243328): Initialization completed with status 0 (time 0).
+12/27/2026 04:04:18 (884363-4148243328): Exit started ....
+12/27/2026 04:04:18 (884363-4148243328): Exit completed with status 0 (time 0).
+12/27/2026 04:04:19 (534624-1203260288 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:04:19 (534624-1203260288): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:04:19 (534624-1203260288): Process ID 38623
+12/27/2026 04:04:19 (534624-1203260288): Creating a new job ...
+12/27/2026 04:04:19 (534624-1203260288): Validating server path: 
+12/27/2026 04:04:19 (534624-1203260288): Server path validation status: 0
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of sleep time value of 0.
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:04:19 (534624-1203260288):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:04:19 (534624-1203260288):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:04:19 (534624-1203260288): Job creation completed with status 0 (time 0).
+12/27/2026 04:04:19 (534624-1203260288): Creating a new job ...
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of sleep time value of 0.
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:04:19 (534624-1203260288):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:04:19 (534624-1203260288):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:04:19 (534624-1203260288): Job creation completed with status 0 (time 0).
+12/27/2026 04:04:19 (534624-1203260288): Creating a new job ...
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of sleep time value of 0.
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:04:19 (534624-1203260288):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:04:19 (534624-1203260288):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:04:19 (534624-1203260288): Job creation completed with status 0 (time 0).
+12/27/2026 04:04:19 (534624-1203260288): Creating a new job ...
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of sleep time value of 0.
+12/27/2026 04:04:19 (534624-1203260288):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:04:19 (534624-1203260288):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:04:19 (534624-1203260288):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:04:19 (534624-1203260288): Job creation completed with status 0 (time 0).
+12/27/2026 04:04:19 (534624-1203260288): Initialization completed with status 0 (time 0).
+12/27/2026 04:04:20 (534624-1203260288): FeatureExists started ....
+12/27/2026 04:04:20 (534624-1203260288): Check-out started ....
+12/27/2026 04:04:20 (534624-1203260288): Testing only for the validity of feature Pegasus_CPU_Accel 22.200...
+12/27/2026 04:04:20 (534624-1203260288): Validity test completed with status -5.
+12/27/2026 04:04:20 (534624-1203260288): Check-out completed with status -5 (time 0).
+12/27/2026 04:04:20 (534624-1203260288): FeatureExists of Pegasus_CPU_Accel completed with status -5 (time 0).
+12/27/2026 04:04:20 (534624-1203260288): FeatureExists started ....
+12/27/2026 04:04:20 (534624-1203260288): Check-out started ....
+12/27/2026 04:04:20 (534624-1203260288): Testing only for the validity of feature Pegasus_DRC_SP 22.200...
+12/27/2026 04:04:20 (534624-1203260288): Validity test completed with status -5.
+12/27/2026 04:04:20 (534624-1203260288): Check-out completed with status -5 (time 0).
+12/27/2026 04:04:20 (534624-1203260288): FeatureExists of Pegasus_DRC_SP completed with status -5 (time 0).
+12/27/2026 04:04:20 (534624-1203260288): Check-out (Increment) started ....
+12/27/2026 04:04:20 (534624-1203260288): Checking out 1 license(s) for Pegasus_DRC 22.200...
+12/27/2026 04:04:20 (534624-1203260288):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 3F099426E9EDDBB8978E ')
+12/27/2026 04:04:20 (534624-1203260288): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 04:04:20 (534624-1203260288): FeatureExists started ....
+12/27/2026 04:04:20 (534624-1203260288): Check-out started ....
+12/27/2026 04:04:20 (534624-1203260288): Testing only for the validity of feature Pegasus_mature_node 22.200...
+12/27/2026 04:04:20 (534624-1203260288): Validity test completed with status -5.
+12/27/2026 04:04:20 (534624-1203260288): Check-out completed with status -5 (time 0).
+12/27/2026 04:04:20 (534624-1203260288): FeatureExists of Pegasus_mature_node completed with status -5 (time 0).
+12/27/2026 04:04:20 (534624-1203260288): FeatureExists started ....
+12/27/2026 04:04:20 (534624-1203260288): Check-out started ....
+12/27/2026 04:04:20 (534624-1203260288): Testing only for the validity of feature Pegasus_16nm 22.200...
+12/27/2026 04:04:20 (534624-1203260288): Validity test completed with status 0.
+12/27/2026 04:04:20 (534624-1203260288): Check-out completed with status 0 (time 0).
+12/27/2026 04:04:20 (534624-1203260288): FeatureExists of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 04:04:20 (534624-1203260288): Added Pegasus_16nm,22.200000 entry with status 0 to feature exists cache
+12/27/2026 04:04:20 (534624-1203260288): Check-out (Increment) started ....
+12/27/2026 04:04:20 (534624-1203260288): Creating a new job ...
+12/27/2026 04:04:20 (534624-1203260288): Validating server path: 5280@cadence
+12/27/2026 04:04:20 (534624-1203260288): Server path validation status: 0
+12/27/2026 04:04:20 (534624-1203260288):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:04:20 (534624-1203260288):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:04:20 (534624-1203260288):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:04:20 (534624-1203260288):   Configuration of sleep time value of 0.
+12/27/2026 04:04:20 (534624-1203260288):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:04:20 (534624-1203260288):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:04:20 (534624-1203260288):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:04:20 (534624-1203260288): Job creation completed with status 0 (time 0).
+12/27/2026 04:04:20 (534624-1203260288): Checking out 1 license(s) for Pegasus_16nm 22.200...
+12/27/2026 04:04:20 (534624-1203260288):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 DF4964A6198E7CCD8226 ')
+12/27/2026 04:04:20 (534624-1203260288): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 04:04:22 (534624-1203260288): Exit started ....
+12/27/2026 04:04:22 (534624-1203260288): Check-in (Increment) of Pegasus_DRC completed with status 0 (time 0).
+12/27/2026 04:04:22 (534624-1203260288): Creating a new job ...
+12/27/2026 04:04:22 (534624-1203260288): Validating server path: 5280@cadence
+12/27/2026 04:04:22 (534624-1203260288): Server path validation status: 0
+12/27/2026 04:04:22 (534624-1203260288):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:04:22 (534624-1203260288):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:04:22 (534624-1203260288):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:04:22 (534624-1203260288):   Configuration of sleep time value of 0.
+12/27/2026 04:04:22 (534624-1203260288):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:04:22 (534624-1203260288):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:04:22 (534624-1203260288):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:04:22 (534624-1203260288): Job creation completed with status 0 (time 0).
+12/27/2026 04:04:22 (534624-1203260288): Check-in (Increment) of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 04:04:22 (534624-1203260288): Exit completed with status 0 (time 0).
+12/27/2026 04:06:02 (479821-4221494016 pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:06:02 (479821-4221494016): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:06:02 (479821-4221494016): Process ID 39134
+12/27/2026 04:06:02 (479821-4221494016): Creating a new job ...
+12/27/2026 04:06:02 (479821-4221494016): Validating server path: 
+12/27/2026 04:06:02 (479821-4221494016): Server path validation status: 0
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of sleep time value of 0.
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:06:02 (479821-4221494016):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:06:02 (479821-4221494016):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:06:02 (479821-4221494016): Job creation completed with status 0 (time 0).
+12/27/2026 04:06:02 (479821-4221494016): Creating a new job ...
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of sleep time value of 0.
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:06:02 (479821-4221494016):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:06:02 (479821-4221494016):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:06:02 (479821-4221494016): Job creation completed with status 0 (time 0).
+12/27/2026 04:06:02 (479821-4221494016): Creating a new job ...
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of sleep time value of 0.
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:06:02 (479821-4221494016):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:06:02 (479821-4221494016):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:06:02 (479821-4221494016): Job creation completed with status 0 (time 0).
+12/27/2026 04:06:02 (479821-4221494016): Creating a new job ...
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of sleep time value of 0.
+12/27/2026 04:06:02 (479821-4221494016):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:06:02 (479821-4221494016):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:06:02 (479821-4221494016):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:06:02 (479821-4221494016): Job creation completed with status 0 (time 0).
+12/27/2026 04:06:02 (479821-4221494016): Initialization completed with status 0 (time 0).
+12/27/2026 04:06:08 (479821-4221494016): Exit started ....
+12/27/2026 04:06:08 (479821-4221494016): Exit completed with status 0 (time 0).
+12/27/2026 04:06:09 (814167-3655637888 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:06:09 (814167-3655637888): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:06:09 (814167-3655637888): Process ID 39339
+12/27/2026 04:06:09 (814167-3655637888): Creating a new job ...
+12/27/2026 04:06:09 (814167-3655637888): Validating server path: 
+12/27/2026 04:06:09 (814167-3655637888): Server path validation status: 0
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of sleep time value of 0.
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:06:09 (814167-3655637888):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:06:09 (814167-3655637888):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:06:09 (814167-3655637888): Job creation completed with status 0 (time 0).
+12/27/2026 04:06:09 (814167-3655637888): Creating a new job ...
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of sleep time value of 0.
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:06:09 (814167-3655637888):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:06:09 (814167-3655637888):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:06:09 (814167-3655637888): Job creation completed with status 0 (time 0).
+12/27/2026 04:06:09 (814167-3655637888): Creating a new job ...
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of sleep time value of 0.
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:06:09 (814167-3655637888):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:06:09 (814167-3655637888):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:06:09 (814167-3655637888): Job creation completed with status 0 (time 0).
+12/27/2026 04:06:09 (814167-3655637888): Creating a new job ...
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of sleep time value of 0.
+12/27/2026 04:06:09 (814167-3655637888):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:06:09 (814167-3655637888):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:06:09 (814167-3655637888):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:06:09 (814167-3655637888): Job creation completed with status 0 (time 0).
+12/27/2026 04:06:09 (814167-3655637888): Initialization completed with status 0 (time 0).
+12/27/2026 04:06:11 (814167-3655637888): Exit started ....
+12/27/2026 04:06:11 (814167-3655637888): Exit completed with status 0 (time 0).
+12/27/2026 04:06:12 (948050-2609191808 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:06:12 (948050-2609191808): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:06:12 (948050-2609191808): Process ID 39362
+12/27/2026 04:06:12 (948050-2609191808): Creating a new job ...
+12/27/2026 04:06:12 (948050-2609191808): Validating server path: 
+12/27/2026 04:06:12 (948050-2609191808): Server path validation status: 0
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of sleep time value of 0.
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:06:12 (948050-2609191808):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:06:12 (948050-2609191808):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:06:12 (948050-2609191808): Job creation completed with status 0 (time 0).
+12/27/2026 04:06:12 (948050-2609191808): Creating a new job ...
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of sleep time value of 0.
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:06:12 (948050-2609191808):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:06:12 (948050-2609191808):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:06:12 (948050-2609191808): Job creation completed with status 0 (time 0).
+12/27/2026 04:06:12 (948050-2609191808): Creating a new job ...
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of sleep time value of 0.
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:06:12 (948050-2609191808):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:06:12 (948050-2609191808):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:06:12 (948050-2609191808): Job creation completed with status 0 (time 0).
+12/27/2026 04:06:12 (948050-2609191808): Creating a new job ...
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of sleep time value of 0.
+12/27/2026 04:06:12 (948050-2609191808):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:06:12 (948050-2609191808):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:06:12 (948050-2609191808):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:06:12 (948050-2609191808): Job creation completed with status 0 (time 0).
+12/27/2026 04:06:12 (948050-2609191808): Initialization completed with status 0 (time 0).
+12/27/2026 04:06:14 (948050-2609191808): FeatureExists started ....
+12/27/2026 04:06:14 (948050-2609191808): Check-out started ....
+12/27/2026 04:06:14 (948050-2609191808): Testing only for the validity of feature Pegasus_CPU_Accel 22.200...
+12/27/2026 04:06:14 (948050-2609191808): Validity test completed with status -5.
+12/27/2026 04:06:14 (948050-2609191808): Check-out completed with status -5 (time 0).
+12/27/2026 04:06:14 (948050-2609191808): FeatureExists of Pegasus_CPU_Accel completed with status -5 (time 0).
+12/27/2026 04:06:14 (948050-2609191808): FeatureExists started ....
+12/27/2026 04:06:14 (948050-2609191808): Check-out started ....
+12/27/2026 04:06:14 (948050-2609191808): Testing only for the validity of feature Pegasus_DRC_SP 22.200...
+12/27/2026 04:06:14 (948050-2609191808): Validity test completed with status -5.
+12/27/2026 04:06:14 (948050-2609191808): Check-out completed with status -5 (time 0).
+12/27/2026 04:06:14 (948050-2609191808): FeatureExists of Pegasus_DRC_SP completed with status -5 (time 0).
+12/27/2026 04:06:14 (948050-2609191808): Check-out (Increment) started ....
+12/27/2026 04:06:14 (948050-2609191808): Checking out 1 license(s) for Pegasus_DRC 22.200...
+12/27/2026 04:06:14 (948050-2609191808):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 3F099426E9EDDBB8978E ')
+12/27/2026 04:06:14 (948050-2609191808): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 04:06:14 (948050-2609191808): FeatureExists started ....
+12/27/2026 04:06:14 (948050-2609191808): Check-out started ....
+12/27/2026 04:06:14 (948050-2609191808): Testing only for the validity of feature Pegasus_mature_node 22.200...
+12/27/2026 04:06:14 (948050-2609191808): Validity test completed with status -5.
+12/27/2026 04:06:14 (948050-2609191808): Check-out completed with status -5 (time 0).
+12/27/2026 04:06:14 (948050-2609191808): FeatureExists of Pegasus_mature_node completed with status -5 (time 0).
+12/27/2026 04:06:14 (948050-2609191808): FeatureExists started ....
+12/27/2026 04:06:14 (948050-2609191808): Check-out started ....
+12/27/2026 04:06:14 (948050-2609191808): Testing only for the validity of feature Pegasus_16nm 22.200...
+12/27/2026 04:06:14 (948050-2609191808): Validity test completed with status 0.
+12/27/2026 04:06:14 (948050-2609191808): Check-out completed with status 0 (time 0).
+12/27/2026 04:06:14 (948050-2609191808): FeatureExists of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 04:06:14 (948050-2609191808): Added Pegasus_16nm,22.200000 entry with status 0 to feature exists cache
+12/27/2026 04:06:14 (948050-2609191808): Check-out (Increment) started ....
+12/27/2026 04:06:14 (948050-2609191808): Creating a new job ...
+12/27/2026 04:06:14 (948050-2609191808): Validating server path: 5280@cadence
+12/27/2026 04:06:14 (948050-2609191808): Server path validation status: 0
+12/27/2026 04:06:14 (948050-2609191808):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:06:14 (948050-2609191808):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:06:14 (948050-2609191808):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:06:14 (948050-2609191808):   Configuration of sleep time value of 0.
+12/27/2026 04:06:14 (948050-2609191808):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:06:14 (948050-2609191808):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:06:14 (948050-2609191808):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:06:14 (948050-2609191808): Job creation completed with status 0 (time 0).
+12/27/2026 04:06:14 (948050-2609191808): Checking out 1 license(s) for Pegasus_16nm 22.200...
+12/27/2026 04:06:14 (948050-2609191808):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 DF4964A6198E7CCD8226 ')
+12/27/2026 04:06:14 (948050-2609191808): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 04:06:15 (948050-2609191808): Exit started ....
+12/27/2026 04:06:15 (948050-2609191808): Check-in (Increment) of Pegasus_DRC completed with status 0 (time 0).
+12/27/2026 04:06:15 (948050-2609191808): Creating a new job ...
+12/27/2026 04:06:15 (948050-2609191808): Validating server path: 5280@cadence
+12/27/2026 04:06:15 (948050-2609191808): Server path validation status: 0
+12/27/2026 04:06:15 (948050-2609191808):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:06:15 (948050-2609191808):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:06:15 (948050-2609191808):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:06:15 (948050-2609191808):   Configuration of sleep time value of 0.
+12/27/2026 04:06:15 (948050-2609191808):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:06:15 (948050-2609191808):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:06:15 (948050-2609191808):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:06:15 (948050-2609191808): Job creation completed with status 0 (time 0).
+12/27/2026 04:06:15 (948050-2609191808): Check-in (Increment) of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 04:06:15 (948050-2609191808): Exit completed with status 0 (time 0).
+12/27/2026 04:12:25 (340298-1035612928 pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:12:25 (340298-1035612928): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:12:25 (340298-1035612928): Process ID 40210
+12/27/2026 04:12:25 (340298-1035612928): Creating a new job ...
+12/27/2026 04:12:25 (340298-1035612928): Validating server path: 
+12/27/2026 04:12:25 (340298-1035612928): Server path validation status: 0
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of sleep time value of 0.
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:12:25 (340298-1035612928):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:12:25 (340298-1035612928):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:12:25 (340298-1035612928): Job creation completed with status 0 (time 0).
+12/27/2026 04:12:25 (340298-1035612928): Creating a new job ...
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of sleep time value of 0.
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:12:25 (340298-1035612928):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:12:25 (340298-1035612928):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:12:25 (340298-1035612928): Job creation completed with status 0 (time 0).
+12/27/2026 04:12:25 (340298-1035612928): Creating a new job ...
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of sleep time value of 0.
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:12:25 (340298-1035612928):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:12:25 (340298-1035612928):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:12:25 (340298-1035612928): Job creation completed with status 0 (time 0).
+12/27/2026 04:12:25 (340298-1035612928): Creating a new job ...
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of sleep time value of 0.
+12/27/2026 04:12:25 (340298-1035612928):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:12:25 (340298-1035612928):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:12:25 (340298-1035612928):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:12:25 (340298-1035612928): Job creation completed with status 0 (time 0).
+12/27/2026 04:12:25 (340298-1035612928): Initialization completed with status 0 (time 0).
+12/27/2026 04:12:32 (340298-1035612928): Exit started ....
+12/27/2026 04:12:32 (340298-1035612928): Exit completed with status 0 (time 0).
+12/27/2026 04:12:33 (224720-3401460608 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:12:33 (224720-3401460608): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:12:33 (224720-3401460608): Process ID 40420
+12/27/2026 04:12:33 (224720-3401460608): Creating a new job ...
+12/27/2026 04:12:33 (224720-3401460608): Validating server path: 
+12/27/2026 04:12:33 (224720-3401460608): Server path validation status: 0
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of sleep time value of 0.
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:12:33 (224720-3401460608):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:12:33 (224720-3401460608):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:12:33 (224720-3401460608): Job creation completed with status 0 (time 0).
+12/27/2026 04:12:33 (224720-3401460608): Creating a new job ...
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of sleep time value of 0.
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:12:33 (224720-3401460608):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:12:33 (224720-3401460608):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:12:33 (224720-3401460608): Job creation completed with status 0 (time 0).
+12/27/2026 04:12:33 (224720-3401460608): Creating a new job ...
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of sleep time value of 0.
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:12:33 (224720-3401460608):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:12:33 (224720-3401460608):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:12:33 (224720-3401460608): Job creation completed with status 0 (time 0).
+12/27/2026 04:12:33 (224720-3401460608): Creating a new job ...
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of sleep time value of 0.
+12/27/2026 04:12:33 (224720-3401460608):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:12:33 (224720-3401460608):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:12:33 (224720-3401460608):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:12:33 (224720-3401460608): Job creation completed with status 0 (time 0).
+12/27/2026 04:12:33 (224720-3401460608): Initialization completed with status 0 (time 0).
+12/27/2026 04:12:34 (224720-3401460608): Exit started ....
+12/27/2026 04:12:34 (224720-3401460608): Exit completed with status 0 (time 0).
+12/27/2026 04:12:35 (324882-461478784 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:12:35 (324882-461478784): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:12:35 (324882-461478784): Process ID 40441
+12/27/2026 04:12:35 (324882-461478784): Creating a new job ...
+12/27/2026 04:12:35 (324882-461478784): Validating server path: 
+12/27/2026 04:12:35 (324882-461478784): Server path validation status: 0
+12/27/2026 04:12:35 (324882-461478784):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:12:35 (324882-461478784):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:12:35 (324882-461478784):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:12:35 (324882-461478784):   Configuration of sleep time value of 0.
+12/27/2026 04:12:35 (324882-461478784):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:12:35 (324882-461478784):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:12:35 (324882-461478784):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:12:35 (324882-461478784): Job creation completed with status 0 (time 0).
+12/27/2026 04:12:35 (324882-461478784): Creating a new job ...
+12/27/2026 04:12:35 (324882-461478784):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:12:35 (324882-461478784):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:12:35 (324882-461478784):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:12:35 (324882-461478784):   Configuration of sleep time value of 0.
+12/27/2026 04:12:35 (324882-461478784):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:12:35 (324882-461478784):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:12:35 (324882-461478784):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:12:35 (324882-461478784): Job creation completed with status 0 (time 0).
+12/27/2026 04:12:35 (324882-461478784): Creating a new job ...
+12/27/2026 04:12:35 (324882-461478784):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:12:35 (324882-461478784):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:12:35 (324882-461478784):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:12:35 (324882-461478784):   Configuration of sleep time value of 0.
+12/27/2026 04:12:35 (324882-461478784):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:12:35 (324882-461478784):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:12:35 (324882-461478784):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:12:35 (324882-461478784): Job creation completed with status 0 (time 0).
+12/27/2026 04:12:35 (324882-461478784): Creating a new job ...
+12/27/2026 04:12:35 (324882-461478784):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:12:35 (324882-461478784):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:12:35 (324882-461478784):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:12:35 (324882-461478784):   Configuration of sleep time value of 0.
+12/27/2026 04:12:35 (324882-461478784):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:12:35 (324882-461478784):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:12:35 (324882-461478784):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:12:35 (324882-461478784): Job creation completed with status 0 (time 0).
+12/27/2026 04:12:35 (324882-461478784): Initialization completed with status 0 (time 0).
+12/27/2026 04:12:37 (324882-461478784): FeatureExists started ....
+12/27/2026 04:12:37 (324882-461478784): Check-out started ....
+12/27/2026 04:12:37 (324882-461478784): Testing only for the validity of feature Pegasus_CPU_Accel 22.200...
+12/27/2026 04:12:37 (324882-461478784): Validity test completed with status -5.
+12/27/2026 04:12:37 (324882-461478784): Check-out completed with status -5 (time 0).
+12/27/2026 04:12:37 (324882-461478784): FeatureExists of Pegasus_CPU_Accel completed with status -5 (time 0).
+12/27/2026 04:12:37 (324882-461478784): FeatureExists started ....
+12/27/2026 04:12:37 (324882-461478784): Check-out started ....
+12/27/2026 04:12:37 (324882-461478784): Testing only for the validity of feature Pegasus_DRC_SP 22.200...
+12/27/2026 04:12:37 (324882-461478784): Validity test completed with status -5.
+12/27/2026 04:12:37 (324882-461478784): Check-out completed with status -5 (time 0).
+12/27/2026 04:12:37 (324882-461478784): FeatureExists of Pegasus_DRC_SP completed with status -5 (time 0).
+12/27/2026 04:12:37 (324882-461478784): Check-out (Increment) started ....
+12/27/2026 04:12:37 (324882-461478784): Checking out 1 license(s) for Pegasus_DRC 22.200...
+12/27/2026 04:12:37 (324882-461478784):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 3F099426E9EDDBB8978E ')
+12/27/2026 04:12:37 (324882-461478784): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 04:12:37 (324882-461478784): FeatureExists started ....
+12/27/2026 04:12:37 (324882-461478784): Check-out started ....
+12/27/2026 04:12:37 (324882-461478784): Testing only for the validity of feature Pegasus_mature_node 22.200...
+12/27/2026 04:12:37 (324882-461478784): Validity test completed with status -5.
+12/27/2026 04:12:37 (324882-461478784): Check-out completed with status -5 (time 0).
+12/27/2026 04:12:37 (324882-461478784): FeatureExists of Pegasus_mature_node completed with status -5 (time 0).
+12/27/2026 04:12:37 (324882-461478784): FeatureExists started ....
+12/27/2026 04:12:37 (324882-461478784): Check-out started ....
+12/27/2026 04:12:37 (324882-461478784): Testing only for the validity of feature Pegasus_16nm 22.200...
+12/27/2026 04:12:37 (324882-461478784): Validity test completed with status 0.
+12/27/2026 04:12:37 (324882-461478784): Check-out completed with status 0 (time 0).
+12/27/2026 04:12:37 (324882-461478784): FeatureExists of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 04:12:37 (324882-461478784): Added Pegasus_16nm,22.200000 entry with status 0 to feature exists cache
+12/27/2026 04:12:37 (324882-461478784): Check-out (Increment) started ....
+12/27/2026 04:12:37 (324882-461478784): Creating a new job ...
+12/27/2026 04:12:37 (324882-461478784): Validating server path: 5280@cadence
+12/27/2026 04:12:37 (324882-461478784): Server path validation status: 0
+12/27/2026 04:12:37 (324882-461478784):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:12:37 (324882-461478784):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:12:37 (324882-461478784):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:12:37 (324882-461478784):   Configuration of sleep time value of 0.
+12/27/2026 04:12:37 (324882-461478784):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:12:37 (324882-461478784):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:12:37 (324882-461478784):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:12:37 (324882-461478784): Job creation completed with status 0 (time 0).
+12/27/2026 04:12:37 (324882-461478784): Checking out 1 license(s) for Pegasus_16nm 22.200...
+12/27/2026 04:12:37 (324882-461478784):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 DF4964A6198E7CCD8226 ')
+12/27/2026 04:12:37 (324882-461478784): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 04:12:38 (324882-461478784): Exit started ....
+12/27/2026 04:12:38 (324882-461478784): Check-in (Increment) of Pegasus_DRC completed with status 0 (time 0).
+12/27/2026 04:12:38 (324882-461478784): Creating a new job ...
+12/27/2026 04:12:38 (324882-461478784): Validating server path: 5280@cadence
+12/27/2026 04:12:38 (324882-461478784): Server path validation status: 0
+12/27/2026 04:12:38 (324882-461478784):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:12:38 (324882-461478784):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:12:38 (324882-461478784):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:12:38 (324882-461478784):   Configuration of sleep time value of 0.
+12/27/2026 04:12:38 (324882-461478784):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:12:38 (324882-461478784):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:12:38 (324882-461478784):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:12:38 (324882-461478784): Job creation completed with status 0 (time 0).
+12/27/2026 04:12:38 (324882-461478784): Check-in (Increment) of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 04:12:38 (324882-461478784): Exit completed with status 0 (time 0).
+12/27/2026 04:17:39 (892781-3227964160 pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:17:39 (892781-3227964160): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:17:39 (892781-3227964160): Process ID 40988
+12/27/2026 04:17:39 (892781-3227964160): Creating a new job ...
+12/27/2026 04:17:39 (892781-3227964160): Validating server path: 
+12/27/2026 04:17:39 (892781-3227964160): Server path validation status: 0
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of sleep time value of 0.
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:17:39 (892781-3227964160):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:17:39 (892781-3227964160):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:17:39 (892781-3227964160): Job creation completed with status 0 (time 0).
+12/27/2026 04:17:39 (892781-3227964160): Creating a new job ...
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of sleep time value of 0.
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:17:39 (892781-3227964160):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:17:39 (892781-3227964160):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:17:39 (892781-3227964160): Job creation completed with status 0 (time 0).
+12/27/2026 04:17:39 (892781-3227964160): Creating a new job ...
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of sleep time value of 0.
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:17:39 (892781-3227964160):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:17:39 (892781-3227964160):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:17:39 (892781-3227964160): Job creation completed with status 0 (time 0).
+12/27/2026 04:17:39 (892781-3227964160): Creating a new job ...
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of sleep time value of 0.
+12/27/2026 04:17:39 (892781-3227964160):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:17:39 (892781-3227964160):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:17:39 (892781-3227964160):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:17:39 (892781-3227964160): Job creation completed with status 0 (time 0).
+12/27/2026 04:17:39 (892781-3227964160): Initialization completed with status 0 (time 0).
+12/27/2026 04:17:46 (892781-3227964160): Exit started ....
+12/27/2026 04:17:46 (892781-3227964160): Exit completed with status 0 (time 0).
+12/27/2026 04:17:47 (777200-2813574016 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:17:47 (777200-2813574016): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:17:47 (777200-2813574016): Process ID 41195
+12/27/2026 04:17:47 (777200-2813574016): Creating a new job ...
+12/27/2026 04:17:47 (777200-2813574016): Validating server path: 
+12/27/2026 04:17:47 (777200-2813574016): Server path validation status: 0
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of sleep time value of 0.
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:17:47 (777200-2813574016):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:17:47 (777200-2813574016):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:17:47 (777200-2813574016): Job creation completed with status 0 (time 0).
+12/27/2026 04:17:47 (777200-2813574016): Creating a new job ...
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of sleep time value of 0.
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:17:47 (777200-2813574016):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:17:47 (777200-2813574016):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:17:47 (777200-2813574016): Job creation completed with status 0 (time 0).
+12/27/2026 04:17:47 (777200-2813574016): Creating a new job ...
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of sleep time value of 0.
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:17:47 (777200-2813574016):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:17:47 (777200-2813574016):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:17:47 (777200-2813574016): Job creation completed with status 0 (time 0).
+12/27/2026 04:17:47 (777200-2813574016): Creating a new job ...
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of sleep time value of 0.
+12/27/2026 04:17:47 (777200-2813574016):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:17:47 (777200-2813574016):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:17:47 (777200-2813574016):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:17:47 (777200-2813574016): Job creation completed with status 0 (time 0).
+12/27/2026 04:17:47 (777200-2813574016): Initialization completed with status 0 (time 0).
+12/27/2026 04:17:48 (777200-2813574016): Exit started ....
+12/27/2026 04:17:48 (777200-2813574016): Exit completed with status 0 (time 0).
+12/27/2026 04:17:49 (877362-4194298752 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:17:49 (877362-4194298752): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:17:49 (877362-4194298752): Process ID 41216
+12/27/2026 04:17:49 (877362-4194298752): Creating a new job ...
+12/27/2026 04:17:49 (877362-4194298752): Validating server path: 
+12/27/2026 04:17:49 (877362-4194298752): Server path validation status: 0
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of sleep time value of 0.
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:17:49 (877362-4194298752):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:17:49 (877362-4194298752):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:17:49 (877362-4194298752): Job creation completed with status 0 (time 0).
+12/27/2026 04:17:49 (877362-4194298752): Creating a new job ...
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of sleep time value of 0.
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:17:49 (877362-4194298752):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:17:49 (877362-4194298752):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:17:49 (877362-4194298752): Job creation completed with status 0 (time 0).
+12/27/2026 04:17:49 (877362-4194298752): Creating a new job ...
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of sleep time value of 0.
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:17:49 (877362-4194298752):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:17:49 (877362-4194298752):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:17:49 (877362-4194298752): Job creation completed with status 0 (time 0).
+12/27/2026 04:17:49 (877362-4194298752): Creating a new job ...
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of sleep time value of 0.
+12/27/2026 04:17:49 (877362-4194298752):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:17:49 (877362-4194298752):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:17:49 (877362-4194298752):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:17:49 (877362-4194298752): Job creation completed with status 0 (time 0).
+12/27/2026 04:17:49 (877362-4194298752): Initialization completed with status 0 (time 0).
+12/27/2026 04:17:51 (877362-4194298752): FeatureExists started ....
+12/27/2026 04:17:51 (877362-4194298752): Check-out started ....
+12/27/2026 04:17:51 (877362-4194298752): Testing only for the validity of feature Pegasus_CPU_Accel 22.200...
+12/27/2026 04:17:51 (877362-4194298752): Validity test completed with status -5.
+12/27/2026 04:17:51 (877362-4194298752): Check-out completed with status -5 (time 0).
+12/27/2026 04:17:51 (877362-4194298752): FeatureExists of Pegasus_CPU_Accel completed with status -5 (time 0).
+12/27/2026 04:17:51 (877362-4194298752): FeatureExists started ....
+12/27/2026 04:17:51 (877362-4194298752): Check-out started ....
+12/27/2026 04:17:51 (877362-4194298752): Testing only for the validity of feature Pegasus_DRC_SP 22.200...
+12/27/2026 04:17:51 (877362-4194298752): Validity test completed with status -5.
+12/27/2026 04:17:51 (877362-4194298752): Check-out completed with status -5 (time 0).
+12/27/2026 04:17:51 (877362-4194298752): FeatureExists of Pegasus_DRC_SP completed with status -5 (time 0).
+12/27/2026 04:17:51 (877362-4194298752): Check-out (Increment) started ....
+12/27/2026 04:17:51 (877362-4194298752): Checking out 1 license(s) for Pegasus_DRC 22.200...
+12/27/2026 04:17:51 (877362-4194298752):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 3F099426E9EDDBB8978E ')
+12/27/2026 04:17:51 (877362-4194298752): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 04:17:51 (877362-4194298752): FeatureExists started ....
+12/27/2026 04:17:51 (877362-4194298752): Check-out started ....
+12/27/2026 04:17:51 (877362-4194298752): Testing only for the validity of feature Pegasus_mature_node 22.200...
+12/27/2026 04:17:51 (877362-4194298752): Validity test completed with status -5.
+12/27/2026 04:17:51 (877362-4194298752): Check-out completed with status -5 (time 0).
+12/27/2026 04:17:51 (877362-4194298752): FeatureExists of Pegasus_mature_node completed with status -5 (time 0).
+12/27/2026 04:17:51 (877362-4194298752): FeatureExists started ....
+12/27/2026 04:17:51 (877362-4194298752): Check-out started ....
+12/27/2026 04:17:51 (877362-4194298752): Testing only for the validity of feature Pegasus_16nm 22.200...
+12/27/2026 04:17:51 (877362-4194298752): Validity test completed with status 0.
+12/27/2026 04:17:51 (877362-4194298752): Check-out completed with status 0 (time 0).
+12/27/2026 04:17:51 (877362-4194298752): FeatureExists of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 04:17:51 (877362-4194298752): Added Pegasus_16nm,22.200000 entry with status 0 to feature exists cache
+12/27/2026 04:17:51 (877362-4194298752): Check-out (Increment) started ....
+12/27/2026 04:17:51 (877362-4194298752): Creating a new job ...
+12/27/2026 04:17:51 (877362-4194298752): Validating server path: 5280@cadence
+12/27/2026 04:17:51 (877362-4194298752): Server path validation status: 0
+12/27/2026 04:17:51 (877362-4194298752):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:17:51 (877362-4194298752):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:17:51 (877362-4194298752):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:17:51 (877362-4194298752):   Configuration of sleep time value of 0.
+12/27/2026 04:17:51 (877362-4194298752):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:17:51 (877362-4194298752):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:17:51 (877362-4194298752):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:17:51 (877362-4194298752): Job creation completed with status 0 (time 0).
+12/27/2026 04:17:51 (877362-4194298752): Checking out 1 license(s) for Pegasus_16nm 22.200...
+12/27/2026 04:17:51 (877362-4194298752):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 DF4964A6198E7CCD8226 ')
+12/27/2026 04:17:51 (877362-4194298752): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 04:17:53 (877362-4194298752): Exit started ....
+12/27/2026 04:17:53 (877362-4194298752): Check-in (Increment) of Pegasus_DRC completed with status 0 (time 0).
+12/27/2026 04:17:53 (877362-4194298752): Creating a new job ...
+12/27/2026 04:17:53 (877362-4194298752): Validating server path: 5280@cadence
+12/27/2026 04:17:53 (877362-4194298752): Server path validation status: 0
+12/27/2026 04:17:53 (877362-4194298752):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:17:53 (877362-4194298752):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:17:53 (877362-4194298752):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:17:53 (877362-4194298752):   Configuration of sleep time value of 0.
+12/27/2026 04:17:53 (877362-4194298752):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:17:53 (877362-4194298752):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:17:53 (877362-4194298752):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:17:53 (877362-4194298752): Job creation completed with status 0 (time 0).
+12/27/2026 04:17:53 (877362-4194298752): Check-in (Increment) of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 04:17:53 (877362-4194298752): Exit completed with status 0 (time 0).
+12/27/2026 04:21:36 (769867-2501501696 pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:21:36 (769867-2501501696): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:21:36 (769867-2501501696): Process ID 41925
+12/27/2026 04:21:36 (769867-2501501696): Creating a new job ...
+12/27/2026 04:21:36 (769867-2501501696): Validating server path: 
+12/27/2026 04:21:36 (769867-2501501696): Server path validation status: 0
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of sleep time value of 0.
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:21:36 (769867-2501501696):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:21:36 (769867-2501501696):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:21:36 (769867-2501501696): Job creation completed with status 0 (time 0).
+12/27/2026 04:21:36 (769867-2501501696): Creating a new job ...
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of sleep time value of 0.
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:21:36 (769867-2501501696):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:21:36 (769867-2501501696):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:21:36 (769867-2501501696): Job creation completed with status 0 (time 0).
+12/27/2026 04:21:36 (769867-2501501696): Creating a new job ...
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of sleep time value of 0.
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:21:36 (769867-2501501696):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:21:36 (769867-2501501696):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:21:36 (769867-2501501696): Job creation completed with status 0 (time 0).
+12/27/2026 04:21:36 (769867-2501501696): Creating a new job ...
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of sleep time value of 0.
+12/27/2026 04:21:36 (769867-2501501696):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:21:36 (769867-2501501696):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:21:36 (769867-2501501696):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:21:36 (769867-2501501696): Job creation completed with status 0 (time 0).
+12/27/2026 04:21:36 (769867-2501501696): Initialization completed with status 0 (time 0).
+12/27/2026 04:21:43 (769867-2501501696): Exit started ....
+12/27/2026 04:21:43 (769867-2501501696): Exit completed with status 0 (time 0).
+12/27/2026 04:21:44 (654283-2111880064 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:21:44 (654283-2111880064): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:21:44 (654283-2111880064): Process ID 42129
+12/27/2026 04:21:44 (654283-2111880064): Creating a new job ...
+12/27/2026 04:21:44 (654283-2111880064): Validating server path: 
+12/27/2026 04:21:44 (654283-2111880064): Server path validation status: 0
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of sleep time value of 0.
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:21:44 (654283-2111880064):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:21:44 (654283-2111880064):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:21:44 (654283-2111880064): Job creation completed with status 0 (time 0).
+12/27/2026 04:21:44 (654283-2111880064): Creating a new job ...
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of sleep time value of 0.
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:21:44 (654283-2111880064):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:21:44 (654283-2111880064):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:21:44 (654283-2111880064): Job creation completed with status 0 (time 0).
+12/27/2026 04:21:44 (654283-2111880064): Creating a new job ...
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of sleep time value of 0.
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:21:44 (654283-2111880064):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:21:44 (654283-2111880064):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:21:44 (654283-2111880064): Job creation completed with status 0 (time 0).
+12/27/2026 04:21:44 (654283-2111880064): Creating a new job ...
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of sleep time value of 0.
+12/27/2026 04:21:44 (654283-2111880064):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:21:44 (654283-2111880064):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:21:44 (654283-2111880064):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:21:44 (654283-2111880064): Job creation completed with status 0 (time 0).
+12/27/2026 04:21:44 (654283-2111880064): Initialization completed with status 0 (time 0).
+12/27/2026 04:21:46 (654283-2111880064): Exit started ....
+12/27/2026 04:21:46 (654283-2111880064): Exit completed with status 0 (time 0).
+12/27/2026 04:21:47 (788163-2884254592 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:21:47 (788163-2884254592): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:21:47 (788163-2884254592): Process ID 42150
+12/27/2026 04:21:47 (788163-2884254592): Creating a new job ...
+12/27/2026 04:21:47 (788163-2884254592): Validating server path: 
+12/27/2026 04:21:47 (788163-2884254592): Server path validation status: 0
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of sleep time value of 0.
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:21:47 (788163-2884254592):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:21:47 (788163-2884254592):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:21:47 (788163-2884254592): Job creation completed with status 0 (time 0).
+12/27/2026 04:21:47 (788163-2884254592): Creating a new job ...
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of sleep time value of 0.
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:21:47 (788163-2884254592):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:21:47 (788163-2884254592):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:21:47 (788163-2884254592): Job creation completed with status 0 (time 0).
+12/27/2026 04:21:47 (788163-2884254592): Creating a new job ...
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of sleep time value of 0.
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:21:47 (788163-2884254592):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:21:47 (788163-2884254592):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:21:47 (788163-2884254592): Job creation completed with status 0 (time 0).
+12/27/2026 04:21:47 (788163-2884254592): Creating a new job ...
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of sleep time value of 0.
+12/27/2026 04:21:47 (788163-2884254592):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:21:47 (788163-2884254592):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:21:47 (788163-2884254592):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:21:47 (788163-2884254592): Job creation completed with status 0 (time 0).
+12/27/2026 04:21:47 (788163-2884254592): Initialization completed with status 0 (time 0).
+12/27/2026 04:21:48 (788163-2884254592): FeatureExists started ....
+12/27/2026 04:21:48 (788163-2884254592): Check-out started ....
+12/27/2026 04:21:48 (788163-2884254592): Testing only for the validity of feature Pegasus_CPU_Accel 22.200...
+12/27/2026 04:21:48 (788163-2884254592): Validity test completed with status -5.
+12/27/2026 04:21:48 (788163-2884254592): Check-out completed with status -5 (time 0).
+12/27/2026 04:21:48 (788163-2884254592): FeatureExists of Pegasus_CPU_Accel completed with status -5 (time 0).
+12/27/2026 04:21:48 (788163-2884254592): FeatureExists started ....
+12/27/2026 04:21:48 (788163-2884254592): Check-out started ....
+12/27/2026 04:21:48 (788163-2884254592): Testing only for the validity of feature Pegasus_DRC_SP 22.200...
+12/27/2026 04:21:48 (788163-2884254592): Validity test completed with status -5.
+12/27/2026 04:21:48 (788163-2884254592): Check-out completed with status -5 (time 0).
+12/27/2026 04:21:48 (788163-2884254592): FeatureExists of Pegasus_DRC_SP completed with status -5 (time 0).
+12/27/2026 04:21:48 (788163-2884254592): Check-out (Increment) started ....
+12/27/2026 04:21:48 (788163-2884254592): Checking out 1 license(s) for Pegasus_DRC 22.200...
+12/27/2026 04:21:48 (788163-2884254592):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 3F099426E9EDDBB8978E ')
+12/27/2026 04:21:48 (788163-2884254592): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 04:21:48 (788163-2884254592): FeatureExists started ....
+12/27/2026 04:21:48 (788163-2884254592): Check-out started ....
+12/27/2026 04:21:48 (788163-2884254592): Testing only for the validity of feature Pegasus_mature_node 22.200...
+12/27/2026 04:21:48 (788163-2884254592): Validity test completed with status -5.
+12/27/2026 04:21:48 (788163-2884254592): Check-out completed with status -5 (time 0).
+12/27/2026 04:21:48 (788163-2884254592): FeatureExists of Pegasus_mature_node completed with status -5 (time 0).
+12/27/2026 04:21:48 (788163-2884254592): FeatureExists started ....
+12/27/2026 04:21:48 (788163-2884254592): Check-out started ....
+12/27/2026 04:21:48 (788163-2884254592): Testing only for the validity of feature Pegasus_16nm 22.200...
+12/27/2026 04:21:48 (788163-2884254592): Validity test completed with status 0.
+12/27/2026 04:21:48 (788163-2884254592): Check-out completed with status 0 (time 0).
+12/27/2026 04:21:48 (788163-2884254592): FeatureExists of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 04:21:48 (788163-2884254592): Added Pegasus_16nm,22.200000 entry with status 0 to feature exists cache
+12/27/2026 04:21:48 (788163-2884254592): Check-out (Increment) started ....
+12/27/2026 04:21:48 (788163-2884254592): Creating a new job ...
+12/27/2026 04:21:48 (788163-2884254592): Validating server path: 5280@cadence
+12/27/2026 04:21:48 (788163-2884254592): Server path validation status: 0
+12/27/2026 04:21:48 (788163-2884254592):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:21:48 (788163-2884254592):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:21:48 (788163-2884254592):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:21:48 (788163-2884254592):   Configuration of sleep time value of 0.
+12/27/2026 04:21:48 (788163-2884254592):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:21:48 (788163-2884254592):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:21:48 (788163-2884254592):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:21:48 (788163-2884254592): Job creation completed with status 0 (time 0).
+12/27/2026 04:21:48 (788163-2884254592): Checking out 1 license(s) for Pegasus_16nm 22.200...
+12/27/2026 04:21:48 (788163-2884254592):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 DF4964A6198E7CCD8226 ')
+12/27/2026 04:21:48 (788163-2884254592): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 04:21:50 (788163-2884254592): Exit started ....
+12/27/2026 04:21:50 (788163-2884254592): Check-in (Increment) of Pegasus_DRC completed with status 0 (time 0).
+12/27/2026 04:21:50 (788163-2884254592): Creating a new job ...
+12/27/2026 04:21:50 (788163-2884254592): Validating server path: 5280@cadence
+12/27/2026 04:21:50 (788163-2884254592): Server path validation status: 0
+12/27/2026 04:21:50 (788163-2884254592):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:21:50 (788163-2884254592):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:21:50 (788163-2884254592):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:21:50 (788163-2884254592):   Configuration of sleep time value of 0.
+12/27/2026 04:21:50 (788163-2884254592):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:21:50 (788163-2884254592):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:21:50 (788163-2884254592):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:21:50 (788163-2884254592): Job creation completed with status 0 (time 0).
+12/27/2026 04:21:50 (788163-2884254592): Check-in (Increment) of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 04:21:50 (788163-2884254592): Exit completed with status 0 (time 0).
+12/27/2026 04:25:17 (362010-1545822976 pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:25:17 (362010-1545822976): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:25:17 (362010-1545822976): Process ID 42696
+12/27/2026 04:25:17 (362010-1545822976): Creating a new job ...
+12/27/2026 04:25:17 (362010-1545822976): Validating server path: 
+12/27/2026 04:25:17 (362010-1545822976): Server path validation status: 0
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of sleep time value of 0.
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:25:17 (362010-1545822976):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:25:17 (362010-1545822976):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:25:17 (362010-1545822976): Job creation completed with status 0 (time 0).
+12/27/2026 04:25:17 (362010-1545822976): Creating a new job ...
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of sleep time value of 0.
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:25:17 (362010-1545822976):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:25:17 (362010-1545822976):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:25:17 (362010-1545822976): Job creation completed with status 0 (time 0).
+12/27/2026 04:25:17 (362010-1545822976): Creating a new job ...
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of sleep time value of 0.
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:25:17 (362010-1545822976):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:25:17 (362010-1545822976):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:25:17 (362010-1545822976): Job creation completed with status 0 (time 0).
+12/27/2026 04:25:17 (362010-1545822976): Creating a new job ...
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of sleep time value of 0.
+12/27/2026 04:25:17 (362010-1545822976):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:25:17 (362010-1545822976):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:25:17 (362010-1545822976):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:25:17 (362010-1545822976): Job creation completed with status 0 (time 0).
+12/27/2026 04:25:17 (362010-1545822976): Initialization completed with status 0 (time 0).
+12/27/2026 04:25:24 (362010-1545822976): Exit started ....
+12/27/2026 04:25:24 (362010-1545822976): Exit completed with status 0 (time 0).
+12/27/2026 04:25:25 (246431-2088737664 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:25:25 (246431-2088737664): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:25:25 (246431-2088737664): Process ID 42905
+12/27/2026 04:25:25 (246431-2088737664): Creating a new job ...
+12/27/2026 04:25:25 (246431-2088737664): Validating server path: 
+12/27/2026 04:25:25 (246431-2088737664): Server path validation status: 0
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of sleep time value of 0.
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:25:25 (246431-2088737664):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:25:25 (246431-2088737664):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:25:25 (246431-2088737664): Job creation completed with status 0 (time 0).
+12/27/2026 04:25:25 (246431-2088737664): Creating a new job ...
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of sleep time value of 0.
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:25:25 (246431-2088737664):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:25:25 (246431-2088737664):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:25:25 (246431-2088737664): Job creation completed with status 0 (time 0).
+12/27/2026 04:25:25 (246431-2088737664): Creating a new job ...
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of sleep time value of 0.
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:25:25 (246431-2088737664):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:25:25 (246431-2088737664):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:25:25 (246431-2088737664): Job creation completed with status 0 (time 0).
+12/27/2026 04:25:25 (246431-2088737664): Creating a new job ...
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of sleep time value of 0.
+12/27/2026 04:25:25 (246431-2088737664):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:25:25 (246431-2088737664):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:25:25 (246431-2088737664):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:25:25 (246431-2088737664): Job creation completed with status 0 (time 0).
+12/27/2026 04:25:25 (246431-2088737664): Initialization completed with status 0 (time 0).
+12/27/2026 04:25:27 (246431-2088737664): Exit started ....
+12/27/2026 04:25:27 (246431-2088737664): Exit completed with status 0 (time 0).
+12/27/2026 04:25:28 (896665-3212073856 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:25:28 (896665-3212073856): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:25:28 (896665-3212073856): Process ID 42927
+12/27/2026 04:25:28 (896665-3212073856): Creating a new job ...
+12/27/2026 04:25:28 (896665-3212073856): Validating server path: 
+12/27/2026 04:25:28 (896665-3212073856): Server path validation status: 0
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of sleep time value of 0.
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:25:28 (896665-3212073856):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:25:28 (896665-3212073856):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:25:28 (896665-3212073856): Job creation completed with status 0 (time 0).
+12/27/2026 04:25:28 (896665-3212073856): Creating a new job ...
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of sleep time value of 0.
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:25:28 (896665-3212073856):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:25:28 (896665-3212073856):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:25:28 (896665-3212073856): Job creation completed with status 0 (time 0).
+12/27/2026 04:25:28 (896665-3212073856): Creating a new job ...
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of sleep time value of 0.
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:25:28 (896665-3212073856):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:25:28 (896665-3212073856):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:25:28 (896665-3212073856): Job creation completed with status 0 (time 0).
+12/27/2026 04:25:28 (896665-3212073856): Creating a new job ...
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of sleep time value of 0.
+12/27/2026 04:25:28 (896665-3212073856):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:25:28 (896665-3212073856):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:25:28 (896665-3212073856):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:25:28 (896665-3212073856): Job creation completed with status 0 (time 0).
+12/27/2026 04:25:28 (896665-3212073856): Initialization completed with status 0 (time 0).
+12/27/2026 04:25:30 (896665-3212073856): FeatureExists started ....
+12/27/2026 04:25:30 (896665-3212073856): Check-out started ....
+12/27/2026 04:25:30 (896665-3212073856): Testing only for the validity of feature Pegasus_CPU_Accel 22.200...
+12/27/2026 04:25:30 (896665-3212073856): Validity test completed with status -5.
+12/27/2026 04:25:30 (896665-3212073856): Check-out completed with status -5 (time 0).
+12/27/2026 04:25:30 (896665-3212073856): FeatureExists of Pegasus_CPU_Accel completed with status -5 (time 0).
+12/27/2026 04:25:30 (896665-3212073856): FeatureExists started ....
+12/27/2026 04:25:30 (896665-3212073856): Check-out started ....
+12/27/2026 04:25:30 (896665-3212073856): Testing only for the validity of feature Pegasus_DRC_SP 22.200...
+12/27/2026 04:25:30 (896665-3212073856): Validity test completed with status -5.
+12/27/2026 04:25:30 (896665-3212073856): Check-out completed with status -5 (time 0).
+12/27/2026 04:25:30 (896665-3212073856): FeatureExists of Pegasus_DRC_SP completed with status -5 (time 0).
+12/27/2026 04:25:30 (896665-3212073856): Check-out (Increment) started ....
+12/27/2026 04:25:30 (896665-3212073856): Checking out 1 license(s) for Pegasus_DRC 22.200...
+12/27/2026 04:25:30 (896665-3212073856):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 3F099426E9EDDBB8978E ')
+12/27/2026 04:25:30 (896665-3212073856): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 04:25:30 (896665-3212073856): FeatureExists started ....
+12/27/2026 04:25:30 (896665-3212073856): Check-out started ....
+12/27/2026 04:25:30 (896665-3212073856): Testing only for the validity of feature Pegasus_mature_node 22.200...
+12/27/2026 04:25:30 (896665-3212073856): Validity test completed with status -5.
+12/27/2026 04:25:30 (896665-3212073856): Check-out completed with status -5 (time 0).
+12/27/2026 04:25:30 (896665-3212073856): FeatureExists of Pegasus_mature_node completed with status -5 (time 0).
+12/27/2026 04:25:30 (896665-3212073856): FeatureExists started ....
+12/27/2026 04:25:30 (896665-3212073856): Check-out started ....
+12/27/2026 04:25:30 (896665-3212073856): Testing only for the validity of feature Pegasus_16nm 22.200...
+12/27/2026 04:25:30 (896665-3212073856): Validity test completed with status 0.
+12/27/2026 04:25:30 (896665-3212073856): Check-out completed with status 0 (time 0).
+12/27/2026 04:25:30 (896665-3212073856): FeatureExists of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 04:25:30 (896665-3212073856): Added Pegasus_16nm,22.200000 entry with status 0 to feature exists cache
+12/27/2026 04:25:30 (896665-3212073856): Check-out (Increment) started ....
+12/27/2026 04:25:30 (896665-3212073856): Creating a new job ...
+12/27/2026 04:25:30 (896665-3212073856): Validating server path: 5280@cadence
+12/27/2026 04:25:30 (896665-3212073856): Server path validation status: 0
+12/27/2026 04:25:30 (896665-3212073856):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:25:30 (896665-3212073856):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:25:30 (896665-3212073856):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:25:30 (896665-3212073856):   Configuration of sleep time value of 0.
+12/27/2026 04:25:30 (896665-3212073856):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:25:30 (896665-3212073856):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:25:30 (896665-3212073856):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:25:30 (896665-3212073856): Job creation completed with status 0 (time 0).
+12/27/2026 04:25:30 (896665-3212073856): Checking out 1 license(s) for Pegasus_16nm 22.200...
+12/27/2026 04:25:30 (896665-3212073856):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 DF4964A6198E7CCD8226 ')
+12/27/2026 04:25:30 (896665-3212073856): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 04:25:31 (896665-3212073856): Exit started ....
+12/27/2026 04:25:31 (896665-3212073856): Check-in (Increment) of Pegasus_DRC completed with status 0 (time 0).
+12/27/2026 04:25:31 (896665-3212073856): Creating a new job ...
+12/27/2026 04:25:31 (896665-3212073856): Validating server path: 5280@cadence
+12/27/2026 04:25:31 (896665-3212073856): Server path validation status: 0
+12/27/2026 04:25:31 (896665-3212073856):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:25:31 (896665-3212073856):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:25:31 (896665-3212073856):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:25:31 (896665-3212073856):   Configuration of sleep time value of 0.
+12/27/2026 04:25:31 (896665-3212073856):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:25:31 (896665-3212073856):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:25:31 (896665-3212073856):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:25:31 (896665-3212073856): Job creation completed with status 0 (time 0).
+12/27/2026 04:25:31 (896665-3212073856): Check-in (Increment) of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 04:25:31 (896665-3212073856): Exit completed with status 0 (time 0).
+12/27/2026 04:36:19 (622010-2584171264 pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:36:19 (622010-2584171264): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:36:19 (622010-2584171264): Process ID 45945
+12/27/2026 04:36:19 (622010-2584171264): Creating a new job ...
+12/27/2026 04:36:19 (622010-2584171264): Validating server path: 
+12/27/2026 04:36:19 (622010-2584171264): Server path validation status: 0
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of sleep time value of 0.
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:36:19 (622010-2584171264):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:36:19 (622010-2584171264):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:36:19 (622010-2584171264): Job creation completed with status 0 (time 0).
+12/27/2026 04:36:19 (622010-2584171264): Creating a new job ...
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of sleep time value of 0.
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:36:19 (622010-2584171264):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:36:19 (622010-2584171264):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:36:19 (622010-2584171264): Job creation completed with status 0 (time 0).
+12/27/2026 04:36:19 (622010-2584171264): Creating a new job ...
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of sleep time value of 0.
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:36:19 (622010-2584171264):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:36:19 (622010-2584171264):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:36:19 (622010-2584171264): Job creation completed with status 0 (time 0).
+12/27/2026 04:36:19 (622010-2584171264): Creating a new job ...
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of sleep time value of 0.
+12/27/2026 04:36:19 (622010-2584171264):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:36:19 (622010-2584171264):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:36:19 (622010-2584171264):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:36:19 (622010-2584171264): Job creation completed with status 0 (time 0).
+12/27/2026 04:36:19 (622010-2584171264): Initialization completed with status 0 (time 0).
+12/27/2026 04:36:26 (622010-2584171264): Exit started ....
+12/27/2026 04:36:26 (622010-2584171264): Exit completed with status 0 (time 0).
+12/27/2026 04:36:27 (506425-116394880 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:36:27 (506425-116394880): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:36:27 (506425-116394880): Process ID 46148
+12/27/2026 04:36:27 (506425-116394880): Creating a new job ...
+12/27/2026 04:36:27 (506425-116394880): Validating server path: 
+12/27/2026 04:36:27 (506425-116394880): Server path validation status: 0
+12/27/2026 04:36:27 (506425-116394880):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:36:27 (506425-116394880):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:36:27 (506425-116394880):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:36:27 (506425-116394880):   Configuration of sleep time value of 0.
+12/27/2026 04:36:27 (506425-116394880):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:36:27 (506425-116394880):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:36:27 (506425-116394880):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:36:27 (506425-116394880): Job creation completed with status 0 (time 0).
+12/27/2026 04:36:27 (506425-116394880): Creating a new job ...
+12/27/2026 04:36:27 (506425-116394880):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:36:27 (506425-116394880):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:36:27 (506425-116394880):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:36:27 (506425-116394880):   Configuration of sleep time value of 0.
+12/27/2026 04:36:27 (506425-116394880):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:36:27 (506425-116394880):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:36:27 (506425-116394880):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:36:27 (506425-116394880): Job creation completed with status 0 (time 0).
+12/27/2026 04:36:27 (506425-116394880): Creating a new job ...
+12/27/2026 04:36:27 (506425-116394880):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:36:27 (506425-116394880):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:36:27 (506425-116394880):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:36:27 (506425-116394880):   Configuration of sleep time value of 0.
+12/27/2026 04:36:27 (506425-116394880):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:36:27 (506425-116394880):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:36:27 (506425-116394880):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:36:27 (506425-116394880): Job creation completed with status 0 (time 0).
+12/27/2026 04:36:27 (506425-116394880): Creating a new job ...
+12/27/2026 04:36:27 (506425-116394880):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:36:27 (506425-116394880):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:36:27 (506425-116394880):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:36:27 (506425-116394880):   Configuration of sleep time value of 0.
+12/27/2026 04:36:27 (506425-116394880):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:36:27 (506425-116394880):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:36:27 (506425-116394880):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:36:27 (506425-116394880): Job creation completed with status 0 (time 0).
+12/27/2026 04:36:27 (506425-116394880): Initialization completed with status 0 (time 0).
+12/27/2026 04:36:29 (506425-116394880): Exit started ....
+12/27/2026 04:36:29 (506425-116394880): Exit completed with status 0 (time 0).
+12/27/2026 04:36:30 (640308-4062989184 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 04:36:30 (640308-4062989184): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 04:36:30 (640308-4062989184): Process ID 46171
+12/27/2026 04:36:30 (640308-4062989184): Creating a new job ...
+12/27/2026 04:36:30 (640308-4062989184): Validating server path: 
+12/27/2026 04:36:30 (640308-4062989184): Server path validation status: 0
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of sleep time value of 0.
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:36:30 (640308-4062989184):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:36:30 (640308-4062989184):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:36:30 (640308-4062989184): Job creation completed with status 0 (time 0).
+12/27/2026 04:36:30 (640308-4062989184): Creating a new job ...
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of sleep time value of 0.
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:36:30 (640308-4062989184):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:36:30 (640308-4062989184):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:36:30 (640308-4062989184): Job creation completed with status 0 (time 0).
+12/27/2026 04:36:30 (640308-4062989184): Creating a new job ...
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of sleep time value of 0.
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:36:30 (640308-4062989184):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:36:30 (640308-4062989184):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:36:30 (640308-4062989184): Job creation completed with status 0 (time 0).
+12/27/2026 04:36:30 (640308-4062989184): Creating a new job ...
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of sleep time value of 0.
+12/27/2026 04:36:30 (640308-4062989184):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:36:30 (640308-4062989184):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:36:30 (640308-4062989184):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:36:30 (640308-4062989184): Job creation completed with status 0 (time 0).
+12/27/2026 04:36:30 (640308-4062989184): Initialization completed with status 0 (time 0).
+12/27/2026 04:36:31 (640308-4062989184): FeatureExists started ....
+12/27/2026 04:36:31 (640308-4062989184): Check-out started ....
+12/27/2026 04:36:31 (640308-4062989184): Testing only for the validity of feature Pegasus_CPU_Accel 22.200...
+12/27/2026 04:36:31 (640308-4062989184): Validity test completed with status -5.
+12/27/2026 04:36:31 (640308-4062989184): Check-out completed with status -5 (time 0).
+12/27/2026 04:36:31 (640308-4062989184): FeatureExists of Pegasus_CPU_Accel completed with status -5 (time 0).
+12/27/2026 04:36:31 (640308-4062989184): FeatureExists started ....
+12/27/2026 04:36:31 (640308-4062989184): Check-out started ....
+12/27/2026 04:36:31 (640308-4062989184): Testing only for the validity of feature Pegasus_DRC_SP 22.200...
+12/27/2026 04:36:31 (640308-4062989184): Validity test completed with status -5.
+12/27/2026 04:36:31 (640308-4062989184): Check-out completed with status -5 (time 0).
+12/27/2026 04:36:31 (640308-4062989184): FeatureExists of Pegasus_DRC_SP completed with status -5 (time 0).
+12/27/2026 04:36:31 (640308-4062989184): Check-out (Increment) started ....
+12/27/2026 04:36:31 (640308-4062989184): Checking out 1 license(s) for Pegasus_DRC 22.200...
+12/27/2026 04:36:31 (640308-4062989184):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 3F099426E9EDDBB8978E ')
+12/27/2026 04:36:31 (640308-4062989184): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 04:36:31 (640308-4062989184): FeatureExists started ....
+12/27/2026 04:36:31 (640308-4062989184): Check-out started ....
+12/27/2026 04:36:31 (640308-4062989184): Testing only for the validity of feature Pegasus_mature_node 22.200...
+12/27/2026 04:36:31 (640308-4062989184): Validity test completed with status -5.
+12/27/2026 04:36:31 (640308-4062989184): Check-out completed with status -5 (time 0).
+12/27/2026 04:36:31 (640308-4062989184): FeatureExists of Pegasus_mature_node completed with status -5 (time 0).
+12/27/2026 04:36:31 (640308-4062989184): FeatureExists started ....
+12/27/2026 04:36:31 (640308-4062989184): Check-out started ....
+12/27/2026 04:36:31 (640308-4062989184): Testing only for the validity of feature Pegasus_16nm 22.200...
+12/27/2026 04:36:31 (640308-4062989184): Validity test completed with status 0.
+12/27/2026 04:36:31 (640308-4062989184): Check-out completed with status 0 (time 0).
+12/27/2026 04:36:31 (640308-4062989184): FeatureExists of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 04:36:31 (640308-4062989184): Added Pegasus_16nm,22.200000 entry with status 0 to feature exists cache
+12/27/2026 04:36:31 (640308-4062989184): Check-out (Increment) started ....
+12/27/2026 04:36:31 (640308-4062989184): Creating a new job ...
+12/27/2026 04:36:31 (640308-4062989184): Validating server path: 5280@cadence
+12/27/2026 04:36:31 (640308-4062989184): Server path validation status: 0
+12/27/2026 04:36:31 (640308-4062989184):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:36:31 (640308-4062989184):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:36:31 (640308-4062989184):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:36:31 (640308-4062989184):   Configuration of sleep time value of 0.
+12/27/2026 04:36:31 (640308-4062989184):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:36:31 (640308-4062989184):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:36:31 (640308-4062989184):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:36:31 (640308-4062989184): Job creation completed with status 0 (time 0).
+12/27/2026 04:36:31 (640308-4062989184): Checking out 1 license(s) for Pegasus_16nm 22.200...
+12/27/2026 04:36:31 (640308-4062989184):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 DF4964A6198E7CCD8226 ')
+12/27/2026 04:36:31 (640308-4062989184): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 04:36:33 (640308-4062989184): Exit started ....
+12/27/2026 04:36:33 (640308-4062989184): Check-in (Increment) of Pegasus_DRC completed with status 0 (time 0).
+12/27/2026 04:36:33 (640308-4062989184): Creating a new job ...
+12/27/2026 04:36:33 (640308-4062989184): Validating server path: 5280@cadence
+12/27/2026 04:36:33 (640308-4062989184): Server path validation status: 0
+12/27/2026 04:36:33 (640308-4062989184):   Configuration of license path is '5280@cadence'.
+12/27/2026 04:36:33 (640308-4062989184):   Configuration of recheck interval minimum is 290.
+12/27/2026 04:36:33 (640308-4062989184):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 04:36:33 (640308-4062989184):   Configuration of sleep time value of 0.
+12/27/2026 04:36:33 (640308-4062989184):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 04:36:33 (640308-4062989184):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 04:36:33 (640308-4062989184):   (System spec would have been user_24@cadence(none) )
+12/27/2026 04:36:33 (640308-4062989184): Job creation completed with status 0 (time 0).
+12/27/2026 04:36:33 (640308-4062989184): Check-in (Increment) of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 04:36:33 (640308-4062989184): Exit completed with status 0 (time 0).
+12/27/2026 17:13:30 (859393-1992307456 pegasus): Initialization started (21.01-s003)...
+12/27/2026 17:13:30 (859393-1992307456): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 17:13:30 (859393-1992307456): Process ID 16682
+12/27/2026 17:13:30 (859393-1992307456): Creating a new job ...
+12/27/2026 17:13:30 (859393-1992307456): Validating server path: 
+12/27/2026 17:13:30 (859393-1992307456): Server path validation status: 0
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of license path is '5280@cadence'.
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of recheck interval minimum is 290.
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of sleep time value of 0.
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 17:13:30 (859393-1992307456):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 17:13:30 (859393-1992307456):   (System spec would have been user_24@cadence(none) )
+12/27/2026 17:13:30 (859393-1992307456): Job creation completed with status 0 (time 0).
+12/27/2026 17:13:30 (859393-1992307456): Creating a new job ...
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of license path is '5280@cadence'.
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of recheck interval minimum is 290.
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of sleep time value of 0.
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 17:13:30 (859393-1992307456):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 17:13:30 (859393-1992307456):   (System spec would have been user_24@cadence(none) )
+12/27/2026 17:13:30 (859393-1992307456): Job creation completed with status 0 (time 0).
+12/27/2026 17:13:30 (859393-1992307456): Creating a new job ...
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of license path is '5280@cadence'.
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of recheck interval minimum is 290.
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of sleep time value of 0.
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 17:13:30 (859393-1992307456):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 17:13:30 (859393-1992307456):   (System spec would have been user_24@cadence(none) )
+12/27/2026 17:13:30 (859393-1992307456): Job creation completed with status 0 (time 0).
+12/27/2026 17:13:30 (859393-1992307456): Creating a new job ...
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of license path is '5280@cadence'.
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of recheck interval minimum is 290.
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of sleep time value of 0.
+12/27/2026 17:13:30 (859393-1992307456):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 17:13:30 (859393-1992307456):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 17:13:30 (859393-1992307456):   (System spec would have been user_24@cadence(none) )
+12/27/2026 17:13:30 (859393-1992307456): Job creation completed with status 0 (time 0).
+12/27/2026 17:13:30 (859393-1992307456): Initialization completed with status 0 (time 0).
+12/27/2026 17:13:36 (859393-1992307456): Exit started ....
+12/27/2026 17:13:36 (859393-1992307456): Exit completed with status 0 (time 0).
+12/27/2026 17:13:38 (743815-901262208 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 17:13:38 (743815-901262208): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 17:13:38 (743815-901262208): Process ID 16892
+12/27/2026 17:13:38 (743815-901262208): Creating a new job ...
+12/27/2026 17:13:38 (743815-901262208): Validating server path: 
+12/27/2026 17:13:38 (743815-901262208): Server path validation status: 0
+12/27/2026 17:13:38 (743815-901262208):   Configuration of license path is '5280@cadence'.
+12/27/2026 17:13:38 (743815-901262208):   Configuration of recheck interval minimum is 290.
+12/27/2026 17:13:38 (743815-901262208):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 17:13:38 (743815-901262208):   Configuration of sleep time value of 0.
+12/27/2026 17:13:38 (743815-901262208):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 17:13:38 (743815-901262208):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 17:13:38 (743815-901262208):   (System spec would have been user_24@cadence(none) )
+12/27/2026 17:13:38 (743815-901262208): Job creation completed with status 0 (time 0).
+12/27/2026 17:13:38 (743815-901262208): Creating a new job ...
+12/27/2026 17:13:38 (743815-901262208):   Configuration of license path is '5280@cadence'.
+12/27/2026 17:13:38 (743815-901262208):   Configuration of recheck interval minimum is 290.
+12/27/2026 17:13:38 (743815-901262208):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 17:13:38 (743815-901262208):   Configuration of sleep time value of 0.
+12/27/2026 17:13:38 (743815-901262208):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 17:13:38 (743815-901262208):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 17:13:38 (743815-901262208):   (System spec would have been user_24@cadence(none) )
+12/27/2026 17:13:38 (743815-901262208): Job creation completed with status 0 (time 0).
+12/27/2026 17:13:38 (743815-901262208): Creating a new job ...
+12/27/2026 17:13:38 (743815-901262208):   Configuration of license path is '5280@cadence'.
+12/27/2026 17:13:38 (743815-901262208):   Configuration of recheck interval minimum is 290.
+12/27/2026 17:13:38 (743815-901262208):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 17:13:38 (743815-901262208):   Configuration of sleep time value of 0.
+12/27/2026 17:13:38 (743815-901262208):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 17:13:38 (743815-901262208):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 17:13:38 (743815-901262208):   (System spec would have been user_24@cadence(none) )
+12/27/2026 17:13:38 (743815-901262208): Job creation completed with status 0 (time 0).
+12/27/2026 17:13:38 (743815-901262208): Creating a new job ...
+12/27/2026 17:13:38 (743815-901262208):   Configuration of license path is '5280@cadence'.
+12/27/2026 17:13:38 (743815-901262208):   Configuration of recheck interval minimum is 290.
+12/27/2026 17:13:38 (743815-901262208):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 17:13:38 (743815-901262208):   Configuration of sleep time value of 0.
+12/27/2026 17:13:38 (743815-901262208):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 17:13:38 (743815-901262208):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 17:13:38 (743815-901262208):   (System spec would have been user_24@cadence(none) )
+12/27/2026 17:13:38 (743815-901262208): Job creation completed with status 0 (time 0).
+12/27/2026 17:13:38 (743815-901262208): Initialization completed with status 0 (time 0).
+12/27/2026 17:13:39 (743815-901262208): Exit started ....
+12/27/2026 17:13:39 (743815-901262208): Exit completed with status 0 (time 0).
+12/27/2026 17:13:40 (843978-4120046464 Pegasus): Initialization started (21.01-s003)...
+12/27/2026 17:13:40 (843978-4120046464): FLEXnet version 11.16.4.0 build 252457
+12/27/2026 17:13:40 (843978-4120046464): Process ID 16914
+12/27/2026 17:13:40 (843978-4120046464): Creating a new job ...
+12/27/2026 17:13:40 (843978-4120046464): Validating server path: 
+12/27/2026 17:13:40 (843978-4120046464): Server path validation status: 0
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of license path is '5280@cadence'.
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of recheck interval minimum is 290.
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of sleep time value of 0.
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 17:13:40 (843978-4120046464):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 17:13:40 (843978-4120046464):   (System spec would have been user_24@cadence(none) )
+12/27/2026 17:13:40 (843978-4120046464): Job creation completed with status 0 (time 0).
+12/27/2026 17:13:40 (843978-4120046464): Creating a new job ...
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of license path is '5280@cadence'.
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of recheck interval minimum is 290.
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of sleep time value of 0.
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 17:13:40 (843978-4120046464):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 17:13:40 (843978-4120046464):   (System spec would have been user_24@cadence(none) )
+12/27/2026 17:13:40 (843978-4120046464): Job creation completed with status 0 (time 0).
+12/27/2026 17:13:40 (843978-4120046464): Creating a new job ...
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of license path is '5280@cadence'.
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of recheck interval minimum is 290.
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of sleep time value of 0.
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 17:13:40 (843978-4120046464):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 17:13:40 (843978-4120046464):   (System spec would have been user_24@cadence(none) )
+12/27/2026 17:13:40 (843978-4120046464): Job creation completed with status 0 (time 0).
+12/27/2026 17:13:40 (843978-4120046464): Creating a new job ...
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of license path is '5280@cadence'.
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of recheck interval minimum is 290.
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of sleep time value of 0.
+12/27/2026 17:13:40 (843978-4120046464):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 17:13:40 (843978-4120046464):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 17:13:40 (843978-4120046464):   (System spec would have been user_24@cadence(none) )
+12/27/2026 17:13:40 (843978-4120046464): Job creation completed with status 0 (time 0).
+12/27/2026 17:13:40 (843978-4120046464): Initialization completed with status 0 (time 0).
+12/27/2026 17:13:42 (843978-4120046464): FeatureExists started ....
+12/27/2026 17:13:42 (843978-4120046464): Check-out started ....
+12/27/2026 17:13:42 (843978-4120046464): Testing only for the validity of feature Pegasus_CPU_Accel 22.200...
+12/27/2026 17:13:42 (843978-4120046464): Validity test completed with status -5.
+12/27/2026 17:13:42 (843978-4120046464): Check-out completed with status -5 (time 0).
+12/27/2026 17:13:42 (843978-4120046464): FeatureExists of Pegasus_CPU_Accel completed with status -5 (time 0).
+12/27/2026 17:13:42 (843978-4120046464): FeatureExists started ....
+12/27/2026 17:13:42 (843978-4120046464): Check-out started ....
+12/27/2026 17:13:42 (843978-4120046464): Testing only for the validity of feature Pegasus_DRC_SP 22.200...
+12/27/2026 17:13:42 (843978-4120046464): Validity test completed with status -5.
+12/27/2026 17:13:42 (843978-4120046464): Check-out completed with status -5 (time 0).
+12/27/2026 17:13:42 (843978-4120046464): FeatureExists of Pegasus_DRC_SP completed with status -5 (time 0).
+12/27/2026 17:13:42 (843978-4120046464): Check-out (Increment) started ....
+12/27/2026 17:13:42 (843978-4120046464): Checking out 1 license(s) for Pegasus_DRC 22.200...
+12/27/2026 17:13:42 (843978-4120046464):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 3F099426E9EDDBB8978E ')
+12/27/2026 17:13:42 (843978-4120046464): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 17:13:42 (843978-4120046464): FeatureExists started ....
+12/27/2026 17:13:42 (843978-4120046464): Check-out started ....
+12/27/2026 17:13:42 (843978-4120046464): Testing only for the validity of feature Pegasus_mature_node 22.200...
+12/27/2026 17:13:42 (843978-4120046464): Validity test completed with status -5.
+12/27/2026 17:13:42 (843978-4120046464): Check-out completed with status -5 (time 0).
+12/27/2026 17:13:42 (843978-4120046464): FeatureExists of Pegasus_mature_node completed with status -5 (time 0).
+12/27/2026 17:13:42 (843978-4120046464): FeatureExists started ....
+12/27/2026 17:13:42 (843978-4120046464): Check-out started ....
+12/27/2026 17:13:42 (843978-4120046464): Testing only for the validity of feature Pegasus_16nm 22.200...
+12/27/2026 17:13:42 (843978-4120046464): Validity test completed with status 0.
+12/27/2026 17:13:42 (843978-4120046464): Check-out completed with status 0 (time 0).
+12/27/2026 17:13:42 (843978-4120046464): FeatureExists of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 17:13:42 (843978-4120046464): Added Pegasus_16nm,22.200000 entry with status 0 to feature exists cache
+12/27/2026 17:13:42 (843978-4120046464): Check-out (Increment) started ....
+12/27/2026 17:13:42 (843978-4120046464): Creating a new job ...
+12/27/2026 17:13:42 (843978-4120046464): Validating server path: 5280@cadence
+12/27/2026 17:13:42 (843978-4120046464): Server path validation status: 0
+12/27/2026 17:13:42 (843978-4120046464):   Configuration of license path is '5280@cadence'.
+12/27/2026 17:13:42 (843978-4120046464):   Configuration of recheck interval minimum is 290.
+12/27/2026 17:13:42 (843978-4120046464):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 17:13:42 (843978-4120046464):   Configuration of sleep time value of 0.
+12/27/2026 17:13:42 (843978-4120046464):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 17:13:42 (843978-4120046464):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 17:13:42 (843978-4120046464):   (System spec would have been user_24@cadence(none) )
+12/27/2026 17:13:42 (843978-4120046464): Job creation completed with status 0 (time 0).
+12/27/2026 17:13:42 (843978-4120046464): Checking out 1 license(s) for Pegasus_16nm 22.200...
+12/27/2026 17:13:42 (843978-4120046464):   (Checked out from file '5280@cadence',
+             line '24.1 05-nov-2027 40 DF4964A6198E7CCD8226 ')
+12/27/2026 17:13:42 (843978-4120046464): Check-out (Increment) completed with status 0 (time 0).
+12/27/2026 17:13:43 (843978-4120046464): Exit started ....
+12/27/2026 17:13:43 (843978-4120046464): Check-in (Increment) of Pegasus_DRC completed with status 0 (time 0).
+12/27/2026 17:13:43 (843978-4120046464): Creating a new job ...
+12/27/2026 17:13:43 (843978-4120046464): Validating server path: 5280@cadence
+12/27/2026 17:13:43 (843978-4120046464): Server path validation status: 0
+12/27/2026 17:13:43 (843978-4120046464):   Configuration of license path is '5280@cadence'.
+12/27/2026 17:13:43 (843978-4120046464):   Configuration of recheck interval minimum is 290.
+12/27/2026 17:13:43 (843978-4120046464):   Configuration of 2000000000 maximum retry calls.
+12/27/2026 17:13:43 (843978-4120046464):   Configuration of sleep time value of 0.
+12/27/2026 17:13:43 (843978-4120046464):   Configuration of display specification is 'localhost:10.0'.
+12/27/2026 17:13:43 (843978-4120046464):   Licenses will be checked out using user_24@cadence(localhost:10.0).
+12/27/2026 17:13:43 (843978-4120046464):   (System spec would have been user_24@cadence(none) )
+12/27/2026 17:13:43 (843978-4120046464): Job creation completed with status 0 (time 0).
+12/27/2026 17:13:43 (843978-4120046464): Check-in (Increment) of Pegasus_16nm completed with status 0 (time 0).
+12/27/2026 17:13:43 (843978-4120046464): Exit completed with status 0 (time 0).
